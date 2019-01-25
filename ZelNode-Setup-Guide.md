@@ -1,3 +1,5 @@
+# Under Construction
+
 This page will provide detailed steps to standing up a ZelNode (works for BAMF, Super, or Basic).
 ### You should have your VPS or server hardware chosen and stood up by this step. Please see page XX for selecting the proper equipment.
 
