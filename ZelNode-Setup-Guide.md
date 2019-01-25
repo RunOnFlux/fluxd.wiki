@@ -116,3 +116,7 @@ Save and close the file, then restart the ZelNode daemon
   "error": ""
 
 }]
+
+10. On the ZelNode daemon, run the command **startzelnode local false**. You should see a successful response.
+
+To view the status of your ZelNode, use the command **getzelnodestatus** on the ZelNode daemon.
