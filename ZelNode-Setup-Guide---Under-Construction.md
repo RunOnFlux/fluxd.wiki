@@ -8,11 +8,13 @@ This page will provide detailed steps to standing up a ZelNode (works for BAMF, 
   * Basic ZelNode - 10,000 ZelCash
   * Super ZelNode - 25,000 ZelCash
   * BAMF ZelNode - 100,000 ZelCash
-* ZelNode Server - Either a VPS or bare metal hardware that meets the required specifications
+* ZelNode Server - VPS meets the required specifications (DigitalOcean droplets used as baseline)
   * Basic - 2vCores | 4GB RAM | 50GB SSD | 2.5TB total monthly up/down bandwidth
   * Super - 4vCores | 8GB RAM | 150GB SSD | 4TB total monthly up/down bandwidth
   * BAMF - 8vCores | 32GB RAM | 600GB SSD | 6TB total monthly up/down bandwidth
-* PC/Mobile device with control wallet (does not need to be open to collect rewards)
+
+_If you are using your own hardware, the system specs can be found_ [here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
+* PC/mobile device with control wallet (does not need to be open to collect rewards)
   * ZelCore with light address support
   * Swing/Full Node wallet
   * ZelCash Daemon
