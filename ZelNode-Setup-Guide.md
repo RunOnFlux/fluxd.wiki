@@ -49,52 +49,35 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ZelNode1 168.104.100.190:16125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0
 
 6. On the control wallet PC, navigate to _%AppData%\Roaming\ZelCash\_, open _zelcash.conf_ in a text editor, and add the following lines:
-> rpcuser=long random username
-
-> rpcpassword=longer random password
-
-> rpcallowip=127.0.0.1
-
-> server=1
-
-> daemon=1
-
-> txindex=1
-
-> logtimestamps=1
-
-> maxconnections=256
-
+```
+rpcuser=long random username
+rpcpassword=longer random password
+rpcallowip=127.0.0.1
+server=1
+daemon=1
+txindex=1
+logtimestamps=1
+maxconnections=256
+```
 Save and close the file, then restart the control wallet.
 
 
 7. On the ZelNode, navigate to _.zelcash/_ directory and open _zelcash.conf_ in nano or VIM to add the following lines:
-> rpcuser=long random username
-
-> rpcpassword=longer random password
-
-> rpcallowip=127.0.0.1
-
-> zelnode=1
-
-> zelnodeprivkey=Result of Step 1
-
-> listen=1
-
-> server=1
-
-> daemon=1
-
-> txindex=1
-
-> logtimestamps=1
-
-> maxconnections=256
-
-> externalip=your ZelNode public ip address
-
-> bind=your ZelNode public ip address
-
+```
+rpcuser=long random username
+rpcpassword=longer random password
+rpcallowip=127.0.0.1
+zelnode=1
+zelnodeprivkey=Result of Step 1
+listen=1
+server=1
+daemon=1
+txindex=1
+logtimestamps=1
+maxconnections=256
+externalip=your ZelNode public ip address
+bind=your ZelNode public ip address
+```
 Save and close the file, then restart the ZelNode daemon
 
 
@@ -102,12 +85,10 @@ Save and close the file, then restart the ZelNode daemon
 
 
 9. If everything was successful, you should see:
-
+```
 "overall": "Successfully started 1 zelnodes, failed to start 0, total 1",
 
-"detail":[
-
-{
+"detail":[{
 
   "alias": _ZelNode Name_,
 
@@ -116,7 +97,7 @@ Save and close the file, then restart the ZelNode daemon
   "error": ""
 
 }]
-
+```
 10. On the ZelNode daemon, run the command **startzelnode local false**. You should see a successful response.
 
 To view the status of your ZelNode, use the command **getzelnodestatus** on the ZelNode daemon.
