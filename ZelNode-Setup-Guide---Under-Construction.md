@@ -33,7 +33,8 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 5. Activate the ZelNode through the control wallet
 
 ***
-# Detailed Setup Steps (Windows, ZelCash Daemon as control wallet)
+# Detailed Setup Steps 
+(Windows, ZelCash Daemon as control wallet)
 1. Using the control wallet (daemon on your everyday PC, not VPS), run the command **createzelnodekey**. This will be the ZelNode private key, not the priv key for your collateral/rewards address.
 2. On the control wallet, run the command **getnewaddress**. This will be your collateral storage and rewards payout address. This must be a transparent address (t-address).
 3. Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2. Ensure you send enough to cover any transaction fees. _Triple check the receiving address. We cannot help you if you transfer funds to the wrong address_.
