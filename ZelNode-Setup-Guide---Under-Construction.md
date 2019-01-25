@@ -13,7 +13,7 @@ This page will provide detailed steps to standing up a ZelNode (works for BAMF, 
   * Super - 4vCores | 8GB RAM | 150GB SSD | 4TB total monthly up/down bandwidth
   * BAMF - 8vCores | 32GB RAM | 600GB SSD | 6TB total monthly up/down bandwidth
 
-_If you are using your own hardware, the system specs can be found_ [here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
+_If you are using your own hardware, the minimum recommended system specs can be found_ [here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
 * PC/mobile device with control wallet (does not need to be open to collect rewards)
   * ZelCore with light address support
   * Swing/Full Node wallet
