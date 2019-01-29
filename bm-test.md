@@ -68,7 +68,7 @@ Sysbench also has many possible tests. We will be using the utility to test the 
 
 Built-in Linux data duplicator (dd) utility is used to test drive speed and overall write times.
 
-Benchmarking performed using Ubuntu 16.04.
+**Benchmarking performed using Ubuntu 16.04.**
 
 ### Nench
 
