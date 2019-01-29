@@ -66,7 +66,9 @@ Nench tests a whole suite of parameters, we are most interested in the IOPS test
 
 Sysbench also has many possible tests. We will be using the utility to test the CPU performance and the sustained SSD access speeds. Prime number search tests the outright speed of the CPU and does not utilize things like hardware-accelerated encryption, making it a suitable performance test.
 
-Built-in Linux data duplicator (dd) utility is used to test drive speed and overall write times
+Built-in Linux data duplicator (dd) utility is used to test drive speed and overall write times.
+
+Benchmarking performed using Ubuntu 16.04.
 
 ### Nench
 
