@@ -70,23 +70,23 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ![Nench example](https://cdn.discordapp.com/attachments/406558417386471424/539872827881422867/unknown.png)
 
-Command: `(curl -s wget.racing/nench.sh | bash; curl -s wget.racing/nench.sh | bash) 2>&1 | tee nench.log`
-Check: ioping: sequential read speed -> iops
-Can also check your bandwidth to multiple high speed servers
+* Command: `(curl -s wget.racing/nench.sh | bash; curl -s wget.racing/nench.sh | bash) 2>&1 | tee nench.log`
+* Check: ioping: sequential read speed -> iops
+* Can also check your bandwidth to multiple high speed servers
 
 ### Sysbench
 
 ![Sysbench example](https://cdn.discordapp.com/attachments/406558417386471424/539873107075268629/unknown.png)
 
-Command: `sysbench --test=cpu --num-threads=8 --cpu-max-prime=60000 run` **Change --num-threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
-Check: Test execution summary -> total time
+* Command: `sysbench --test=cpu --num-threads=8 --cpu-max-prime=60000 run` **Change --num-threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
+* Check: Test execution summary -> total time
 
 ### DD (data duplicator)
 
 ![dd example](https://cdn.discordapp.com/attachments/406558417386471424/539878423879745537/unknown.png)
 
-Command: `dd if=/dev/zero of=sb-io-test bs=1M count=10k conv=fdatasync; rm -rf sb-io-test`
-Check: Drive speed
+* Command: `dd if=/dev/zero of=sb-io-test bs=1M count=10k conv=fdatasync; rm -rf sb-io-test`
+* Check: Drive speed
 
 ## DigitalOcean Droplet benchmarking results
 
