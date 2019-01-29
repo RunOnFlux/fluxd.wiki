@@ -1,0 +1,110 @@
+# This page lays out benchmarking tools, results, and minimum requirements as tested on DigitalOcean for a BAMF, Super, and Basic spec. tier.
+
+**_Please read: In-depth look at ZelNode specs, dates, etc: [Medium Article](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)_**
+
+**_Please consider using the Zel DigitalOcean Referral code: [https://m.do.co/c/c9c22684c5db](https://m.do.co/c/c9c22684c5db)_**
+
+Multiple DigitalOcean Droplets at the BAMF, Super, and Basic requirement levels were tested using two separate OSS benchmarking tools. Remember that the Zel Network is being created to provide enterprise-grade hardware to the ecosystem for future development, and the requirements reflect such.
+
+Tests include:
+* CPU performance via a large prime number search
+* Storage drive speed check
+* Storage drive IOPS check
+* Benchmark tools also display system specs (e.g. total RAM, CPU family/speed) for reference
+
+_There is also a test to determine the number of available threads for reference, but you should already know how many threads your system has available, either spec'd by the VPS provider, or resource management on bare metal_
+
+***
+
+## System Specifications - Differences between VPS and bare metal/co-located hardware
+
+Having both VPS and bare metal options provides greater decentralization of the Zel Computational Network both in ownership and geographic location. It also makes it harder to establish a hardware baseline with so many system configuration and infrastructure variables. We have set standards separately for VPS and bare metal/dedicated, as described below. First, the specifications, then the benchmarking results.
+
+### VPS Specifications (based on DigitalOcean Droplets)
+Since a VPS user typically can't specify a hardware config (CPUs can vary by luck of the draw), we have provided generic VPS hardware specs as stated below. Benchmarking is based on Droplets spec'd for each ZelNode tier. Use these numbers to check if your preferred VPS provider can meet the minimum requirements to ensure payout after network activation.
+
+**VPS hardware specs by tier**
+* **Basic** | 2vCore | 4GB RAM | 50GB SSD | 2.5TB total monthly bandwidth @ 100mbps+
+* **Super** | 4vCore | 8GB RAM | 150GB SSD | 4TB total monthly bandwidth @ 100mbps+
+* **BAMF** | 8vCore | 32GB RAM | 600GB SSD | 6TB total monthly bandwidth @ 100mbps+
+
+### Bare metal server specifications
+There are a near-infinite number of possible server configurations. We are providing a baseline spec that is known to successfully meet the requirements; there are many other combinations that can meet the benchmarking requirements. Ultimately it is up to you to k now if your hardware can pass. If you are unsure, please use a VPS until you are certain of which hardware to buy, this is a completely new type of network and we all will need to grow with it.
+
+**Server specs by tier**
+
+**BAMF:**
+* CPU: Intel Xeon E5-2690v1 (circa 2012+) or better
+* RAM: 32GB DDR3 or better (Xeons typically come with ECC)
+* SSD: 600GB (SATA III, 6Gb/s) or better w/ I/O speeds > 250 MB/s
+* Bandwidth: 6TB total up/down transfer w/ speeds of 100mbps+
+
+**Super:**
+* CPU: Intel i5/i7 with 4+ cores & hyperthreading (circa 2017+) or better 
+* RAM: 8GB DDR3/4 or better
+* SSD: 150GB (SATA III, 6Gb/s) or better w/ I/O speeds > 250MB/s
+* Bandwidth: 4TB total up/down transfer w/ speeds of 100mbps+
+* _Possible to run in NUC-style configuration_
+
+**Basic:**
+* CPU: Intel i3 2.0GHz, Haswell Gen4 family or better
+* RAM: 4GB DDR3/4 or better
+* SSD: 50GB (SATA III, 6 Gb/s) or better w/ I/O speeds > 250MB/s
+* Bandwidth: 2.5TB total up/down transfer w/ speeds of 100mbps+
+* _Possible to run in NUC-style configuration_
+
+### Configurations other than stated above, or those wishing to run multiple nodes per chassis, should take care to benchmark before committing to a large capital investment. Also consider the costs of co-location, electricity, bandwidth, etc.
+
+## Benchmarking of DigitalOcean Droplets
+
+[Nench](https://github.com/n-st/nench) and [Sysbench](https://github.com/akopytov/sysbench) were used for benchmarking purposes. Nench can be called with a curl or wget command, and Sysbench can be installed via 
+`apt-get install sysbench` (run update/upgrade if necessary). Instructions are courtesy of [haydenjames](https://github.com/haydenjames/bench-scripts/blob/master/README.md)
+
+Nench tests a whole suite of parameters, we are most interested in the IOPS test for the SSDs.
+
+Sysbench also has many possible tests. We will be using the utility to test the CPU performance and the sustained SSD access speeds. Prime number search tests the outright speed of the CPU and does not utilize things like hardware-accelerated encryption, making it a suitable performance test.
+
+Built-in Linux data duplicator (dd) utility is used to test drive speed and overall write times
+
+### Nench
+
+![Nench example](https://cdn.discordapp.com/attachments/406558417386471424/539872827881422867/unknown.png)
+
+Command: `(curl -s wget.racing/nench.sh | bash; curl -s wget.racing/nench.sh | bash) 2>&1 | tee nench.log`
+Check: ioping: sequential read speed -> iops
+Can also check your bandwidth to multiple high speed servers
+
+### Sysbench
+
+![Sysbench example](https://cdn.discordapp.com/attachments/406558417386471424/539873107075268629/unknown.png)
+
+Command: `sysbench --test=cpu --num-threads=8 --cpu-max-prime=60000 run` **Change --num-threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
+Check: Test execution summary -> total time
+
+### DD (data duplicator)
+
+![dd example](https://cdn.discordapp.com/attachments/406558417386471424/539878423879745537/unknown.png)
+
+Command: `dd if=/dev/zero of=sb-io-test bs=1M count=10k conv=fdatasync; rm -rf sb-io-test`
+Check: Drive speed
+
+## DigitalOcean Droplet benchmarking results
+
+![Droplet Benchmarking Results](https://cdn.discordapp.com/attachments/406558417386471424/539881400850186261/unknown.png)
+
+## Minimum benchmarking requirements
+
+**BAMF:**
+* CPU | Sysbench prime total time (60,000 max primes): < 19 seconds
+* SSD IOPS | Nench total iops: > 700
+* SSD speed | dd speed (count=10k): > 250 MB/s
+
+**Super:**
+* CPU | Sysbench prime total time (60,000 max primes): < 51 seconds
+* SSD IOPS | Nench total iops: > 700
+* SSD speed | dd speed (count=10k): > 250MB/s
+
+**Basic:**
+* CPU | Sysbench prime total time (60,000 max primes): < 72 seconds
+* SSD IOPS | Nench total iops: > 700
+* SSD speed | dd speed (count=10k): > 250MB/s
