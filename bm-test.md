@@ -101,14 +101,14 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 **BAMF:**
 * CPU | Sysbench prime total time (60,000 max primes): **< 19 seconds**
 * SSD IOPS | Nench total iops: **> 700**
-* SSD speed | dd speed (count=10k): **> 250 MB/s**
+* SSD speed | dd speed (count=10k): **> 200 MB/s**
 
 **Super:**
 * CPU | Sysbench prime total time (60,000 max primes): **< 51 seconds**
 * SSD IOPS | Nench total iops: **> 700**
-* SSD speed | dd speed (count=10k): **> 250MB/s**
+* SSD speed | dd speed (count=10k): **> 200MB/s**
 
 **Basic:**
 * CPU | Sysbench prime total time (60,000 max primes): **< 72 seconds**
 * SSD IOPS | Nench total iops: **> 700**
-* SSD speed | dd speed (count=10k): **> 250MB/s**
+* SSD speed | dd speed (count=10k): **> 200MB/s**
