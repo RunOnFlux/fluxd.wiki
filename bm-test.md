@@ -100,17 +100,17 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ## Minimum benchmarking requirements as captured from DO Droplets at each spec. tier.
 
-**BAMF:**
+**BAMF (8vCore, 32GB RAM, 640GB SSD)**
 * CPU | Sysbench prime total time (60,000 max prime): **< 21 seconds**
 * SSD IOPS | Nench total iops: **> 700**
 * SSD speed | dd speed (count=10k): **> 200 MB/s**
 
-**Super:**
+**Super (4vCore, 8GB RAM, 160GB SSD)**
 * CPU | Sysbench prime total time (60,000 max prime): **< 55 seconds**
 * SSD IOPS | Nench total iops: **> 700**
 * SSD speed | dd speed (count=10k): **> 200MB/s**
 
-**Basic:**
+**Basic (2vCore, 4GB RAM, 80GB SSD)**
 * CPU | Sysbench prime total time (60,000 max prime): **< 75 seconds**
 * SSD IOPS | Nench total iops: **> 700**
 * SSD speed | dd speed (count=10k): **> 200MB/s**
