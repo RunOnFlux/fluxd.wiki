@@ -100,9 +100,13 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ## DigitalOcean Droplet benchmarking results
 
+These were some of the better results we captured from DigitalOcean Droplets during testing. There are variations depending on which virtualized CPU you are assigned. 
+
 ![Droplet Benchmarking Results](https://cdn.discordapp.com/attachments/406558417386471424/539881400850186261/unknown.png)
 
 ## Minimum benchmarking requirements as captured from DO Droplets at each spec. tier.
+
+These minimum numbers are based on statistical analysis performed on roughly 12 different Droplets per tier. The requirements below cover the range of random Droplets out to ~2.5 standard deviations, capturing roughly 99% of possible Droplet creations. We will continue to add benchmarks to the sample population during testnet release and adjust requirements if necessary. The minimums will most likely not change much from the stated values below.
 
 **BAMF (8vCore, 32GB RAM, 640GB SSD)**
 * CPU | Sysbench prime total time (60,000 max prime): **< 21 seconds**
