@@ -98,7 +98,7 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ![Droplet Benchmarking Results](https://cdn.discordapp.com/attachments/406558417386471424/539881400850186261/unknown.png)
 
-## Minimum benchmarking requirements
+## Minimum benchmarking requirements as captured from DO Droplets at each spec. tier.
 
 **BAMF:**
 * CPU | Sysbench prime total time (60,000 max prime): **< 21 seconds**
