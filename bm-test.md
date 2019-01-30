@@ -28,7 +28,7 @@ Since a VPS user typically can't specify a hardware config (CPUs can vary by luc
 * **Super** | 4vCore | 8GB RAM | 150GB SSD | 4TB total monthly bandwidth @ 100mbps+
 * **Basic** | 2vCore | 4GB RAM | 50GB SSD | 2.5TB total monthly bandwidth @ 100mbps+
 
-
+_Drive storage specs are total space of the drive. With the OS and other small necessities being part of overhead, the true usable disk space will likely be slightly under the stated values_
 
 ### Bare metal server specifications
 There are a near-infinite number of possible server configurations. We are providing a baseline spec that is known to successfully meet the requirements; there are many other combinations that can meet the benchmarking requirements. Ultimately it is up to you to k now if your hardware can pass. If you are unsure, please use a VPS until you are certain of which hardware to buy, this is a completely new type of network and we all will need to grow with it.
@@ -38,20 +38,20 @@ There are a near-infinite number of possible server configurations. We are provi
 **BAMF:**
 * CPU: Intel Xeon E5-2690v1 (circa 2012+) or better
 * RAM: 32GB DDR3 or better (Xeons typically come with ECC)
-* SSD: 600GB (SATA III, 6Gb/s) or better w/ I/O speeds > 250 MB/s
+* SSD: 600GB (SATA III, 6Gb/s) or better w/ I/O speeds > 200 MB/s
 * Bandwidth: 6TB total up/down transfer w/ speeds of 100mbps+
 
 **Super:**
 * CPU: Intel i5/i7 with 4+ cores & hyperthreading (circa 2017+) or better 
 * RAM: 8GB DDR3/4 or better
-* SSD: 150GB (SATA III, 6Gb/s) or better w/ I/O speeds > 250MB/s
+* SSD: 150GB (SATA III, 6Gb/s) or better w/ I/O speeds > 200MB/s
 * Bandwidth: 4TB total up/down transfer w/ speeds of 100mbps+
 * _Possible to run in NUC-style configuration_
 
 **Basic:**
 * CPU: Intel i3 2.0GHz, Haswell Gen4 family or better
 * RAM: 4GB DDR3/4 or better
-* SSD: 50GB (SATA III, 6 Gb/s) or better w/ I/O speeds > 250MB/s
+* SSD: 50GB (SATA III, 6 Gb/s) or better w/ I/O speeds > 200MB/s
 * Bandwidth: 2.5TB total up/down transfer w/ speeds of 100mbps+
 * _Possible to run in NUC-style configuration_
 
