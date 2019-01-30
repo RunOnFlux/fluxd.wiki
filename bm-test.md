@@ -1,8 +1,8 @@
-# This page lays out benchmarking tools, results, and minimum requirements as tested on DigitalOcean for a BAMF, Super, and Basic spec. tier.
+## This page lays out benchmarking tools, results, and minimum requirements as tested on DigitalOcean for a BAMF, Super, and Basic spec. tier.
 
-**_Please read: In-depth look at ZelNode specs, dates, etc: [Medium Article](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)_**
+### **_Please read: In-depth look at ZelNode specs, dates, etc: [Medium Article](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)_**
 
-**_Please consider using the Zel DigitalOcean Referral code: [https://m.do.co/c/c9c22684c5db](https://m.do.co/c/c9c22684c5db)_**
+### **_Please consider using the Zel DigitalOcean Referral code: [https://m.do.co/c/c9c22684c5db](https://m.do.co/c/c9c22684c5db)_**
 
 Multiple DigitalOcean Droplets at the BAMF, Super, and Basic requirement levels were tested using two separate OSS benchmarking tools. Remember that the Zel Network is being created to provide enterprise-grade hardware to the ecosystem for future development, and the requirements reflect such.
 
@@ -17,6 +17,8 @@ _There is also a test to determine the number of available threads for reference
 ***
 
 ## System Specifications - Differences between VPS and bare metal/co-located hardware
+
+> **Benchmarking specs subject to change during testnet investigation. We strive to keep ZelNodes as fair as possible to stand up for the typical Zel holder.**
 
 Having both VPS and bare metal options provides greater decentralization of the Zel Computational Network both in ownership and geographic location. It also makes it harder to establish a hardware baseline with so many system configuration and infrastructure variables. We have set standards separately for VPS and bare metal/dedicated, as described below. First, the specifications, then the benchmarking results.
 
