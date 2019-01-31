@@ -17,7 +17,7 @@ This page will provide detailed steps to standing up a ZelNode (works for BAMF, 
 
 _If you are using your own hardware, the minimum recommended system specs can be found_ [here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
 * PC/mobile device with control wallet (does not need to be open to collect rewards)
-  * ZelCore with light address support
+  * ZelCore Full Node
   * Swing/Full Node wallet
   * ZelCash Daemon
 * Unique, static IP address (per ZelNode)
