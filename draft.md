@@ -20,7 +20,7 @@ This page will provide detailed steps to standing up a ZelNode (works for BAMF, 
   * Swing/Full Node wallet
   * ZelCash Daemon
 
-_If you are using your own hardware, the minimum recommended system specs can be found_ [here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
+_If you are using your own hardware, the minimum recommended system specs can be_ [found here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
 
 _Control wallet will be the address where the collateral is stored and rewards are deposited. There is no ZelCash held on the VPS/server/ZelNode._
 
