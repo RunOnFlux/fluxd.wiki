@@ -44,16 +44,17 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ![zelnodes management](https://cdn.discordapp.com/attachments/540391965250945032/540393190444892161/unknown.png)
 4. Select **Setup ZelNodes**.
 ## 5. This is a step-by-step guide built into ZelCore. Follow the instructions to easily set up your ZelNode control wallet.
-6. Back up your address(es) in your desired file location by selecting the file path and clicking **Backup all addresses**.
-7. Set the Automatic Log Out slider to **Never** so ZelCore does not log out during setup steps. Click **Next Step**.
+6. Back up your address/priv keys in your desired file location by selecting the file path and clicking **Backup all addresses**.
+7. Set the Automatic Log Out slider to **Never** so ZelCore does not log out during setup steps. Click **Next Step**.\
+_Remember to set the Automatic Log Out slider back to your original settings after ZelNode setup._
 ![timeout slider](https://i.gyazo.com/67a57936e8cb7ede196db7110b1d7f5b.gif)
 8. ZelCore will automatically configure your zelcash.conf file to work with ZelNodes. Select **Next Step**.
 ![zelcash.conf on control wallet](https://cdn.discordapp.com/attachments/540391965250945032/540420848688037917/unknown.png)
 9. Select which tier of ZelNode you wish to set up.
 ![node tier](https://i.gyazo.com/396c8058a02a0cf2f67d64bd1240bc13.gif)
-9. Enter the IP address of your VPS/server and select **Next Step**. If you do not have a server, select **I do not have a Server** and follow instructions for setting up a VPS.
-![enter VPS ip](https://i.gyazo.com/5b756b9e21347bf51c2c2050dc170f7d.gif)
-10. Now you must select the address which holds the collateral for your ZelNode. If you have not performed the transfer, select **Generate a new address** and transfer _**EXACTLY 10,000/25,000/100,000**_ ZelCash to your new address (click the address to copy to clipboard), depending on which tier you wish to stand up. Remember to account for any possible transaction fees.
+10. Enter the IP address of your VPS/server and select **Next Step**. If you do not have a server, select **I do not have a Server** and follow instructions for setting up a VPS.
+![enter VPS IP](https://i.gyazo.com/89d3c6bcf085fea2644ad21fbadb45c0.gif)
+11. Now you must select the address which holds the collateral for your ZelNode. If you have not performed the transfer, select **Generate a new address** and transfer _**EXACTLY 10,000/25,000/100,000**_ ZelCash to your new address (click the address to copy to clipboard), depending on which tier you wish to stand up. Remember to account for any possible transaction fees.
 ![copy new address](https://i.gyazo.com/aa3d40359c96cb3422e6e86fe7c66267.gif)
 ![zelnodeprivkey](https://i.gyazo.com/afdbdac452ad837c165a9d42a98d1fca.gif)
 ![tx funds](https://i.gyazo.com/2790843620270fede12b8203c050bc77.gif)
@@ -66,7 +67,7 @@ _You can select **Backup Private Key next** to see your ZelNode private key. You
 ![zelnode.conf gen](https://cdn.discordapp.com/attachments/540391965250945032/540412662744612876/unknown.png)
 15. The daemon will restart, allow 60 seconds for relaunch and syncing.
 16. The required zelcash.conf file for your ZelNode/VPS/server is auto-generated and shown. Select **Copy configuration to clipboard**. This text must be pasted into _~/.zelcash/zelcash.conf_ on your ZelNode.
-* On the VPS/server, use command `sudo nano ~/.zelcash/zelcash.conf`, then right-click in the screen area to paste your configuration, `CTRL+X` to exit, `Y`, then Enter key to save and exit text editor.
+* On the VPS/server, use command `sudo nano ~/.zelcash/zelcash.conf`, then right-click in the screen area to paste your configuration, `CTRL+X`, then `Y`, then **Enter key** to save and exit the text editor.
 ![zelcash.conf zelnode](https://cdn.discordapp.com/attachments/540391965250945032/540413419585798180/unknown.png)
 17. Stop and restart the daemon on your ZelNode.
 * `~/zelcashNodes/src/.zelcash-cli stop`
