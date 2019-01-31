@@ -54,7 +54,10 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 9. Enter the IP address of your VPS/server and select **Next Step**. If you do not have a server, select **I do not have a Server** and follow instructions for setting up a VPS.
 ![enter VPS ip](https://i.gyazo.com/5b756b9e21347bf51c2c2050dc170f7d.gif)
 10. Now you must select the address which holds the collateral for your ZelNode. If you have not performed the transfer, select **Generate a new address** and transfer _**EXACTLY 10,000/25,000/100,000**_ ZelCash to your new address (click the address to copy to clipboard), depending on which tier you wish to stand up. Remember to account for any possible transaction fees.
-11. You can select **Backup Private Key next** to see your ZelNode private key. You can write it down to save for later reference. Close the _Private Key_ window, 
+![copy new address](https://i.gyazo.com/aa3d40359c96cb3422e6e86fe7c66267.gif)
+![zelnodeprivkey](https://i.gyazo.com/afdbdac452ad837c165a9d42a98d1fca.gif)
+![tx funds](https://i.gyazo.com/2790843620270fede12b8203c050bc77.gif)
+_You can select **Backup Private Key next** to see your ZelNode private key. You can write it down to save for later reference. Close the _Private Key_ window_
 12. If sending funds to a new address, wait until the balance is confirmed. After the transaction is confirmed, click **Refresh list** and select the ZelNode output that holds your collateral amount.
 ![Select zelnode tx output](https://cdn.discordapp.com/attachments/540391965250945032/540411667343736852/unknown.png)
 13. Enter the nickname for your ZelNode, e.g. _ParkerBasic1_, and select **Continue ZelNode Setup**.
