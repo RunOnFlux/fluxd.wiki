@@ -48,6 +48,7 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 7. Set the Automatic Log Out slider to **Never** so ZelCore does not log out during setup steps. Click **Next Step**.
 ![timeout slider](https://i.gyazo.com/67a57936e8cb7ede196db7110b1d7f5b.gif)
 8. ZelCore will automatically configure your zelcash.conf file to work with ZelNodes. Select **Next Step**.
+![zelcash.conf on control wallet](https://cdn.discordapp.com/attachments/540391965250945032/540420848688037917/unknown.png)
 9. Select which tier of ZelNode you wish to set up.
 ![node tier](https://i.gyazo.com/396c8058a02a0cf2f67d64bd1240bc13.gif)
 9. Enter the IP address of your VPS/server and select **Next Step**. If you do not have a server, select **I do not have a Server** and follow instructions for setting up a VPS.
