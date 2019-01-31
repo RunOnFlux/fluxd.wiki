@@ -45,7 +45,7 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 4. Select **Setup ZelNodes**.
 ## 5. This is a step-by-step guide built into ZelCore. Follow the instructions to easily set up your ZelNode control wallet.
 6. Back up your address(es) in your desired file location by selecting the file path and clicking **Backup all addresses**.
-7. Set the Automatic Log Out slider to **Never* so ZelCore does not log out during setup steps. Click **Next Step**.
+7. Set the Automatic Log Out slider to **Never** so ZelCore does not log out during setup steps. Click **Next Step**.
 ![timeout slider](https://i.gyazo.com/67a57936e8cb7ede196db7110b1d7f5b.gif)
 8. ZelCore will automatically configure your zelcash.conf file to work with ZelNodes. Select **Next Step**.
 9. Select which tier of ZelNode you wish to set up.
