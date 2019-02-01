@@ -12,8 +12,8 @@
 [ZelNodes Webpage](https://zel.cash/zelnodes/)
 
 ### ZelNodes Wiki:
-[Benchmarking Resources](https://github.com/zelcash/zelcashNodes/wiki/Benchmarking-%7C-For-Characterization-Only)\
-[Selecting VPS/hardware](https://github.com/zelcash/zelcashNodes/wiki/Selecting-VPS-providers-or-bare-metal-hardware)\
-[ZelNode Setup w/ ZelCore Control Wallet](https://github.com/zelcash/zelcashNodes/wiki/ZelNode-Setup-Guide-%7C-ZelCore-Full-Node)\
-[ZelNode Setup w/ Daemon Control Wallet](https://github.com/zelcash/zelcashNodes/wiki/ZelNode-Setup-Guide-%7C-Daemon)
+[Benchmarking Resources](https://github.com/zelcash/zelcash/wiki/Benchmarking-%7C-For-Characterization-Only)\
+[Selecting VPS/hardware](https://github.com/zelcash/zelcash/wiki/Selecting-VPS-providers-or-bare-metal-hardware)\
+[ZelNode Setup w/ ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Setup-Guide-%7C-ZelCore-Full-Node)\
+[ZelNode Setup w/ Daemon Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Setup-Guide-%7C-Daemon)
 
