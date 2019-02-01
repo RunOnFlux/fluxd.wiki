@@ -45,7 +45,8 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 5. On the control wallet PC, navigate to _%AppData%\Roaming\ZelCash\_, open _zelnode.conf_ in a text editor, and add your ZelNode details from Steps 1 and 4.
 
 ### Format:
-**[Any Name] [ZelNode IP address:port] [priv key from Step 1] [ZelNode output from Step 4] [Tx output digit from Step4]**
+**[Any Name] [ZelNode IP address:port] [priv key from Step 1] [ZelNode output from Step 4] [Tx output digit from Step4]**\
+_There are spaces between the brackets_
 ### Example:
 ZelNode1 168.104.100.190:16125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0
 
