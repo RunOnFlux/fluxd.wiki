@@ -2,7 +2,7 @@
 ## Guide for using ZelCash Daemon As Control Wallet
 
 This page will provide detailed steps to standing up a ZelNode (works for BAMF, Super, or Basic).
-### You should have your VPS or server hardware chosen and stood up by this step. Please see [this page](https://github.com/zelcash/zelcashNodes/wiki/Selecting-VPS-providers-or-bare-metal-hardware) for selecting the proper equipment.
+### You should have your VPS or server hardware chosen and stood up by this step. Please see [this page](https://github.com/zelcash/zelcash/wiki/Selecting-VPS-providers-or-bare-metal-hardware) for selecting the proper equipment.
 
 ***
 
