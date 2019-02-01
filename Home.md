@@ -3,13 +3,20 @@
 ## ZelNodes Information Index
 
 ***
+### Source Code:
+[source](https://github.com/zelcash/zelcash/tree/beta_nodes)
+**Naked Binaries Download**
+_Linux_
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd)
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli)
 
-### Medium Article Posts:
-[ZelNodes — The decentralized, scalable, high-availability computing network](https://medium.com/@ZelOfficial/zelnodes-the-decentralized-scalable-high-availability-computing-network-57c1b4245fbd)\
-[ZelNodes — Dates, Specs, Network Upgrade, Payout Cycles, et al.](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
+_Windows_
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe)
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)
 
-### Websites:
-[ZelNodes Webpage](https://zel.cash/zelnodes/)
+_MacOS_
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)
 
 ### ZelNodes Wiki:
 [Benchmarking Resources](https://github.com/zelcash/zelcash/wiki/Benchmarking-Synopsis-Beta)\
@@ -17,3 +24,9 @@
 [ZelNode Setup w/ ZelCore Control Wallet--NOT RELEASED](https://github.com/zelcash/zelcash/wiki/ZelNode-Setup-Guide-%7C-ZelCore-Full-Node)\
 [ZelNode Setup w/ Daemon Control Wallet--RELEASED](https://github.com/zelcash/zelcash/wiki/ZelNode-Setup-Guide-%7C-Daemon)
 
+### Medium Article Posts:
+[ZelNodes — The decentralized, scalable, high-availability computing network](https://medium.com/@ZelOfficial/zelnodes-the-decentralized-scalable-high-availability-computing-network-57c1b4245fbd)\
+[ZelNodes — Dates, Specs, Network Upgrade, Payout Cycles, et al.](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
+
+### Websites:
+[ZelNodes Webpage](https://zel.cash/zelnodes/)
