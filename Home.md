@@ -4,7 +4,7 @@
 
 ***
 ### Source Code:
-[source](https://github.com/zelcash/zelcash/tree/beta_nodes)
+[Source Branch](https://github.com/zelcash/zelcash/tree/beta_nodes)
 
 ### Naked Binaries Download
 **_Linux_**\
