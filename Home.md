@@ -4,18 +4,18 @@
 
 ***
 ### Source Code:
-[source](https://github.com/zelcash/zelcash/tree/beta_nodes)\
+[source](https://github.com/zelcash/zelcash/tree/beta_nodes)
 
 ### Naked Binaries Download
-_Linux_\
+**_Linux_**\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd)\
 [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli)
 
-_Windows_\
+**_Windows_**\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe)\
 [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)
 
-_MacOS_\
+**_MacOS_**\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
 [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)
 
