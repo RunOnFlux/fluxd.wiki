@@ -50,7 +50,7 @@ _There are spaces between the brackets_
 ### Example:
 ZelNode1 168.104.100.190:26125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0
 
-**Testnet uses port `26125`. After activation to mainnet, use port `16125`***
+**Testnet uses port `26125`. After activation to mainnet, use port `16125`**
 
 6. On the control wallet PC, navigate to _%AppData%\Roaming\ZelCash\_, open _zelcash.conf_ in a text editor, and add the following lines:
 ```
