@@ -55,10 +55,11 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ***
 # Detailed Setup Steps 
 ### (Windows, ZelCash Daemon as control wallet)
-1. Using the control wallet (daemon on your everyday PC, not VPS), run the command **createzelnodekey**. This will be the ZelNode private key, not the priv key for your collateral/rewards address.
-2. On the control wallet, run the command **getnewaddress**. This will be your collateral storage and rewards payout address. This must be a transparent address (t-address).
+_NOTE: Set up 2 CMD windows in your daemon/cli directory. Run ./zelcashd in 1 window (this will run continually). Window 2 will be where you call ./zelcash-cli (this will only run for each command, don't try to launch zelcash-cli, it will just close the window._
+1. Using the control wallet (daemon on your everyday PC, not VPS), run the command `zelcash-cli createzelnodekey`. This will be the ZelNode private key, not the priv key for your collateral/rewards address.
+2. On the control wallet, run the command `zelcash-cli getnewaddress`. This will be your collateral storage and rewards payout address. This must be a transparent address (t-address).
 3. Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2. Ensure you send enough to cover any transaction fees. _Triple check the receiving address. We cannot help you if you transfer funds to the wrong address_.
-4. Once your transfer is confirmed (check the address at [ZelCash Block Explorer](https://explorer.zel.cash), needs 2 confirmations minimum), use your control wallet to run the command **getzelnodeoutputs**.
+4. Once your transfer is confirmed (check the address at [ZelCash Block Explorer](https://testnetnodes.zel.cash), needs 2 confirmations minimum), use your control wallet to run the command `zelcash-cli getzelnodeoutputs`.
 5. On the control wallet PC, navigate to _%AppData%\Roaming\ZelCash\_, open _zelnode.conf_ in a text editor, and add your ZelNode details from Steps 1 and 4.
 
 ### Format:
@@ -102,7 +103,7 @@ bind=your ZelNode public ip address
 Save and close the file, then restart the ZelNode daemon
 
 
-8. On the control wallet, run the command **startzelnode alias false**
+8. On the control wallet, run the command `zelcash-cli startzelnode alias false`.
 
 
 9. If everything was successful, you should see:
@@ -119,6 +120,6 @@ Save and close the file, then restart the ZelNode daemon
 
 }]
 ```
-10. On the ZelNode daemon, run the command **startzelnode local false**. You should see a successful response.
+10. On the ZelNode daemon, run the command `zelcash-cli startzelnode local false`. You should see a successful response.
 
-To view the status of your ZelNode, use the command **getzelnodestatus** on the ZelNode daemon.
+To view the status of your ZelNode, use the command `zelcash-cli getzelnodestatus` on the ZelNode daemon.
