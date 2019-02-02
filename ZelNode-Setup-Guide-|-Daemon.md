@@ -1,15 +1,15 @@
 ## Downloads (as of 02Feb2019)
 Pre-compiled binaries\
-_Mac:_\
+**_Mac:_**\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
 [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)\
-_Linux:_\
+**_Linux:_**\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd)\
 [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli)\
-_Windows:_\
+**_Windows:_**\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe)\
 [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)\
-_Source:_\
+**_Source:_**\
 https://github.com/zelcash/zelcash/tree/beta_nodes
 ***
 
