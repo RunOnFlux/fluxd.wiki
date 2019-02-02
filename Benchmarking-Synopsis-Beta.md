@@ -1,4 +1,5 @@
-## This page lays out benchmarking tools, results, and minimum requirements as tested on DigitalOcean for a BAMF, Super, and Basic spec. tier.
+## _New CPU benchmarking script and metrics will be released tomorrow, February 2, 2019._
+The issue currently is that Ubuntu 16 defaults to a different version of Sysbench (tool used to benchmark CPU performance) than Ubuntu 18 does. We will have the new benchmarking steps and a more robust metric to indicate if your VPS/server can meet requirements.
 
 ### **_Please read: In-depth look at ZelNode specs, dates, etc: [Medium Article](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)_**
 
