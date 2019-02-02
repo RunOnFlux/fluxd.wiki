@@ -1,5 +1,5 @@
 ## Downloads
-Pre-compiled binaries
+Pre-compiled binaries\
 _Mac:_\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
 [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)\
