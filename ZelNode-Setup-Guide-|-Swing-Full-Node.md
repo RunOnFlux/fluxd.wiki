@@ -1,4 +1,24 @@
-# Under Construction
+## BETA BETA BETA
+## Downloads (as of 02Feb2019)
+
+[Swing Nodes Beta](https://zelcore.io/downloads/nodes/testnetv6/SwingWalletNodes.zip)
+Pre-compiled binaries\
+**_Mac:_**\
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)\
+**_Linux:_**\
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd)\
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli)\
+**_Windows:_**\
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe)\
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)\
+**_Source:_**\
+https://github.com/zelcash/zelcash/tree/beta_nodes
+
+_NOTES:_
+> you just need to put the binaries inside the folder and execute ZelCashSwingWalletUI.jar
+also, because we are on testnet, if you add, change or delete a zelnode, before you restart the wallet so that the changes take effect you will have to copy zelnode.conf file from appdata\zelcash folder to appdata\zelcash\testnet6 folder of the testnet blockchain
+
 ## Guide for using ZelCash Swing/Full Node as Control Wallet
 
 This page will provide detailed steps to standing up a ZelNode (works for BAMF, Super, or Basic).
