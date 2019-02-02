@@ -1,7 +1,7 @@
 ## BETA BETA BETA
 ## Downloads (as of 02Feb2019)
 
-[Swing Nodes Beta](https://zelcore.io/downloads/nodes/testnetv6/SwingWalletNodes.zip)
+[Swing Nodes Beta](https://zelcore.io/downloads/nodes/testnetv6/SwingWalletNodes.zip)\
 Pre-compiled binaries\
 **_Mac:_**\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
