@@ -1,7 +1,7 @@
 ## BETA BETA BETA
 ## Downloads (as of 02Feb2019)
 
-[ZelCore Full Node BETA](https://zelcore.io/downloads/nodes/testnetv6/zelcoreNodes.exe) <<<---Portable version only
+[ZelCore Full Node BETA](https://zelcore.io/downloads/nodes/testnetv6/zelcoreNodes.exe) <<<---Portable Windows version only
 
 ***
 
