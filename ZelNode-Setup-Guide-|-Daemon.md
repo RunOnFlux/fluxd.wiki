@@ -110,7 +110,7 @@ Save and close the file, then restart the ZelNode daemon
 
 "detail":[{
 
-  "alias": _ZelNode Name_,
+  "alias": [ZelNode Name],
 
   "result": "success",
 
