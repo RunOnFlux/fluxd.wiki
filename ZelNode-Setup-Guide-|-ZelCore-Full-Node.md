@@ -1,4 +1,10 @@
-# Under Construction
+## BETA BETA BETA
+## Downloads (as of 02Feb2019)
+
+[ZelCore Full Node BETA](https://zelcore.io/downloads/nodes/testnetv6/zelcoreNodes.exe) <<<---Portable version only
+
+***
+
 ## Guide for using ZelCore Full Node as Control Wallet
 
 This page will provide detailed steps to standing up a ZelNode (works for BAMF, Super, or Basic).
