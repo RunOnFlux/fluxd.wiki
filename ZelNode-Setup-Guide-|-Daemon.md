@@ -102,9 +102,7 @@ bind=your ZelNode public ip address
 ```
 Save and close the file, then restart the ZelNode daemon
 
-
-8. On the control wallet, run the command `zelcash-cli startzelnode alias false`.
-
+8. On the control wallet, run the command `zelcash-cli startzelnode alias false [ZelnodeName]`.
 
 9. If everything was successful, you should see:
 ```
