@@ -16,7 +16,7 @@ This page will provide detailed steps to standing up a ZelNode (works for BAMF, 
   * Super - 4vCores | 8GB RAM | 150GB SSD | 4TB total monthly up/down bandwidth
   * BAMF - 8vCores | 32GB RAM | 600GB SSD | 6TB total monthly up/down bandwidth
 * Unique, static IP address (per ZelNode)
-* PC device with control wallet (does not need to be open to collect rewards)
+* PC with control wallet (does not need to be open to collect rewards)
   * ZelCash Swing/Full Node
   * Swing/Full Node wallet
   * ZelCash Daemon
