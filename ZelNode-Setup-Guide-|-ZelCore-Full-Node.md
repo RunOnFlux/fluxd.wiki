@@ -20,6 +20,8 @@ This page will provide detailed steps to standing up a ZelNode (works for BAMF, 
   * ZelCore Full Node
   * Swing/Full Node wallet
   * ZelCash Daemon
+* Successfully pass benchmarking
+* 97%+ uptime requirement
 
 _If you are using your own hardware, the minimum recommended system specs can be_ [found here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
 
