@@ -7,8 +7,6 @@ The issue currently is that Ubuntu 16 defaults to a different version of Sysbenc
 
 ### **_Please consider using the Zel DigitalOcean Referral code: [https://m.do.co/c/c9c22684c5db](https://m.do.co/c/c9c22684c5db)_**
 
-> ### **_This guide will move to a different, permanent location after code release._**
-
 ***
 
 Multiple DigitalOcean Droplets at the BAMF, Super, and Basic requirement levels were tested using two separate OSS benchmarking tools. Remember that the Zel Network is being created to provide enterprise-grade hardware to the ecosystem for future development, and the requirements reflect such.
