@@ -37,6 +37,8 @@ Since a VPS user typically can't specify a hardware config (CPUs can vary by luc
 
 _Drive storage specs are total space of the drive. With the OS and other small necessities being part of overhead, the true usable disk space will likely be slightly under the stated values_
 
+***
+
 ### Bare metal server specifications
 There are a near-infinite number of possible server configurations. We are providing a baseline spec that is known to successfully meet the requirements; there are many other combinations that can meet the benchmarking requirements. Ultimately it is up to you to know if your hardware can pass. If you are unsure, please use a VPS until you are certain of which hardware to buy, this is a completely new type of network and we all will need to grow with it.
 
@@ -63,6 +65,8 @@ There are a near-infinite number of possible server configurations. We are provi
 * _Possible to run in NUC-style configuration_
 
 ### Configurations other than stated above, or those wishing to run multiple nodes per chassis, should take care to benchmark before committing to a large capital investment. Also consider the costs of co-location, electricity, bandwidth, etc.
+
+***
 
 ## Benchmarking of DigitalOcean Droplets
 
@@ -104,6 +108,8 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 These were some of the better results we captured from DigitalOcean Droplets during testing. There are variations depending on which virtualized CPU you are assigned. 
 
 ![Droplet Benchmarking Results](https://cdn.discordapp.com/attachments/406558417386471424/539881400850186261/unknown.png)
+
+***
 
 ## Minimum benchmarking requirements as captured from DO Droplets at each spec. tier.
 
