@@ -3,17 +3,19 @@
 ***
 
 Pre-compiled binaries
-Mac:\
+_Mac:_\
 https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac\
 https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac\
-Linux:\
+_Linux:_\
 https://zelcore.io/downloads/nodes/testnetv6/zelcashd\
 https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli\
-Windows:\
+_Windows:_\
 https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe\
 https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe\
-Source:\
+_Source:_\
 https://github.com/zelcash/zelcash/tree/beta_nodes
+***
+
 
 ## Guide for using ZelCash Daemon As Control Wallet
 
