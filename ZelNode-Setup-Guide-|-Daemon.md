@@ -1,7 +1,4 @@
 ## Downloads
-
-***
-
 Pre-compiled binaries
 _Mac:_\
 [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
