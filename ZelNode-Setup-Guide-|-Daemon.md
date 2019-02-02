@@ -55,7 +55,7 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ***
 # Detailed Setup Steps 
 ### (Windows, ZelCash Daemon as control wallet)
-_NOTE: Set up 2 CMD windows in your daemon/cli directory. Run ./zelcashd in 1 window (this will run continually). Window 2 will be where you call ./zelcash-cli (this will only run for each command, don't try to launch zelcash-cli, it will just close the window._
+_NOTE: Set up 2 CMD windows in your daemon/cli directory. Run zelcashd in 1 window (this will run continually). Window 2 will be where you call zelcash-cli (this will only run for each command, don't try to launch zelcash-cli, it will just close the window._
 1. Using the control wallet (daemon on your everyday PC, not VPS), run the command `zelcash-cli createzelnodekey`. This will be the ZelNode private key, not the priv key for your collateral/rewards address.
 2. On the control wallet, run the command `zelcash-cli getnewaddress`. This will be your collateral storage and rewards payout address. This must be a transparent address (t-address).
 3. Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2. Ensure you send enough to cover any transaction fees. _Triple check the receiving address. We cannot help you if you transfer funds to the wrong address_.
