@@ -4,14 +4,14 @@
 
 Pre-compiled binaries
 _Mac:_\
-https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac\
-https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac\
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)\
 _Linux:_\
-https://zelcore.io/downloads/nodes/testnetv6/zelcashd\
-https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli\
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd)\
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli)\
 _Windows:_\
-https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe\
-https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe\
+[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe)\
+[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)\
 _Source:_\
 https://github.com/zelcash/zelcash/tree/beta_nodes
 ***
