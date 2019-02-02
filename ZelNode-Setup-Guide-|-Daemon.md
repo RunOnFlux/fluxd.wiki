@@ -37,6 +37,8 @@ _If you are using your own hardware, the minimum recommended system specs can be
   * Swing/Full Node wallet
   * ZelCash Daemon
 * Unique, static IP address (per ZelNode)
+* Successfully pass benchmarking
+* 97%+ uptime requirement
 
 _Control wallet will be the address where the collateral is stored and rewards are deposited_
 
