@@ -76,10 +76,10 @@ _You can select **Backup Private Key next** to see your ZelNode private key. You
 ![zelnode.conf gen](https://cdn.discordapp.com/attachments/540391965250945032/540412662744612876/unknown.png)
 15. The daemon will restart, allow 60 seconds for relaunch and syncing.
 16. The required zelcash.conf file for your ZelNode/VPS/server is auto-generated and shown. Select **Copy configuration to clipboard**. This text must be pasted into _~/.zelcash/zelcash.conf_ on your ZelNode.
+* Make sure your daemon is stopped: `~/zelcash/src/.zelcash-cli stop`
 * On the VPS/server, use command `sudo nano ~/.zelcash/zelcash.conf`, then right-click in the screen area to paste your configuration, `CTRL+X`, then `Y`, then **Enter key** to save and exit the text editor.
 ![zelcash.conf zelnode](https://cdn.discordapp.com/attachments/540391965250945032/540413419585798180/unknown.png)
-17. Stop and restart the daemon on your ZelNode.
-* `~/zelcash/src/.zelcash-cli stop`
+17. Restart the daemon on your ZelNode.
 * `~/zelcash/src/.zelcashd`
 18. Back on ZelCore, select **Activate my ZelNode** to activate your ZelNode in the control wallet.
 ![activation](https://cdn.discordapp.com/attachments/540391965250945032/540414704439394304/unknown.png)
