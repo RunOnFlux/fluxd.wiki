@@ -79,12 +79,12 @@ _You can select **Backup Private Key next** to see your ZelNode private key. You
 * On the VPS/server, use command `sudo nano ~/.zelcash/zelcash.conf`, then right-click in the screen area to paste your configuration, `CTRL+X`, then `Y`, then **Enter key** to save and exit the text editor.
 ![zelcash.conf zelnode](https://cdn.discordapp.com/attachments/540391965250945032/540413419585798180/unknown.png)
 17. Stop and restart the daemon on your ZelNode.
-* `~/zelcashNodes/src/.zelcash-cli stop`
-* `~/zelcashNodes/src/.zelcashd`
+* `~/zelcash/src/.zelcash-cli stop`
+* `~/zelcash/src/.zelcashd`
 18. Back on ZelCore, select **Activate my ZelNode** to activate your ZelNode in the control wallet.
 ![activation](https://cdn.discordapp.com/attachments/540391965250945032/540414704439394304/unknown.png)
 19. On your ZelNode, activate the ZelNode
-* `~/zelcashNodes/src/.zelcash-cli startzelnode local false`\
+* `~/zelcash/src/.zelcash-cli startzelnode local false`\
 You will see a _successful_ message if everything is working correctly.
 20. In ZelCore, you can click **Show On Network** to see your newly stood up ZelNode. _Note: It could take a few minutes to show up on the network.__
 21. You can use the network utility to view All ZelNodes, ZelNodes by tier, and stats summary of ZelNodes.
