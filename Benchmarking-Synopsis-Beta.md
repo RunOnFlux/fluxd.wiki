@@ -1,5 +1,5 @@
-## _New CPU benchmarking script and metrics will be released tomorrow, February 2, 2019._
-The issue currently is that Ubuntu 16 defaults to a different version of Sysbench (tool used to benchmark CPU performance) than Ubuntu 18 does. We will have the new benchmarking steps and a more robust metric to indicate if your VPS/server can meet requirements.
+## _New CPU benchmarking script and metrics are released for CPU benchtesting._
+Ubuntu 16 and 18 default to installing different versions of Sysbench. The commands below will install Sysbench v1.0.16. Only this version of Sysbench will properly measure your CPU performance for characterization against the minimum requirements at the end of this page.
 
 ***
 
@@ -75,7 +75,7 @@ There are a near-infinite number of possible server configurations. We are provi
 * Sysbench can be installed via:
 > curl -s https://packagecloud.io/install/repositories/akopytov/sysbench/script.deb.sh | sudo bash\
 > apt install sysbench\
-Instructions are courtesy of [haydenjames](https://github.com/haydenjames/bench-scripts/blob/master/README.md)
+_Instructions are courtesy of [haydenjames](https://github.com/haydenjames/bench-scripts/blob/master/README.md)_
 
 Nench tests a whole suite of parameters, we are most interested in the IOPS test for the SSDs.
 
@@ -95,7 +95,7 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ### Sysbench
 
-![Sysbench example](https://cdn.discordapp.com/attachments/406558417386471424/539873107075268629/unknown.png)
+![Sysbench example](https://cdn.discordapp.com/attachments/406558417386471424/541503551072108545/unknown.png)
 
 * Command: `sysbench --test=cpu --threads=8 --cpu-max-prime=60000 --time=20 run` **Change --threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
 * Check: events per second
