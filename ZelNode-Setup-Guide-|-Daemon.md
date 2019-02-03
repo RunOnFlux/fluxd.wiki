@@ -60,7 +60,7 @@ _NOTE: Set up 2 CMD windows in your daemon/cli directory. Run zelcashd in 1 wind
 2. On the control wallet, run the command `zelcash-cli getnewaddress`. This will be your collateral storage and rewards payout address. This must be a transparent address (t-address).
 3. Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2. Ensure you send enough to cover any transaction fees. _Triple check the receiving address. We cannot help you if you transfer funds to the wrong address_.
 4. Once your transfer is confirmed (check the address at [ZelCash Testnet Explorer](https://testnetnodes.zel.cash), needs 2 confirmations minimum), use your control wallet to run the command `zelcash-cli getzelnodeoutputs`.
-5. On the control wallet PC, navigate to _%AppData%\Roaming\ZelCash\_, open _zelnode.conf_ in a text editor, and add your ZelNode details from Steps 1 and 4.
+5. On the control wallet PC, navigate to _%AppData%\Roaming\ZelCash\testnet6_, open _zelnode.conf_ in a text editor, and add your ZelNode details from Steps 1 and 4.
 
 ### Format:
 **[ZelnodeName] [ZelNode IP address:port] [priv key from Step 1] [ZelNode output from Step 4] [Tx output digit from Step4]**\
