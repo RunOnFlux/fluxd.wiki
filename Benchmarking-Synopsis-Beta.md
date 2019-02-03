@@ -113,12 +113,12 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ## Minimum benchmarking requirements as captured from DO Droplets at each spec. tier.
 
-These minimum numbers are based on statistical analysis performed on roughly 12 different Droplets per tier. The requirements below cover the range of random Droplets out to ~2 standard deviations. We will continue to add benchmarks to the sample population during testnet release and adjust requirements if necessary.
+These minimum numbers are based on statistical analysis performed on roughly 12 different Droplets per tier. The requirements below cover the range of random Droplets out to >1 standard deviations. We will continue to add benchmarks to the sample population during testnet release and adjust requirements if necessary.
 
 > ### These specs are for Sysbench v1.0.16. Installation instructions are above.
 
 **BAMF (8vCore, 32GB RAM, 640GB SSD)**
-* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 550**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 500**
 * SSD IOPS | Nench total iops: **> 700**
 * SSD speed | dd speed (count=10k): **> 200 MB/s**
 
