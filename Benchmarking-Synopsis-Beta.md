@@ -1,4 +1,4 @@
-## _New CPU benchmarking script and metrics are released for CPU benchtesting._
+## _New benchmarking script and metrics released for CPU benchtesting._
 Ubuntu 16 and 18 default to installing different versions of Sysbench. The commands below will install Sysbench v1.0.16. Only this version of Sysbench will properly measure your CPU performance for characterization against the minimum requirements at the end of this page.
 
 ***
