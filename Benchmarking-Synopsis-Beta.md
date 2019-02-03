@@ -74,6 +74,7 @@ There are a near-infinite number of possible server configurations. We are provi
 * Nench can be called with the curl command below
 * Sysbench can be installed via:\
 > `curl -s https://packagecloud.io/install/repositories/akopytov/sysbench/script.deb.sh | sudo bash`\
+-----\
 > `apt install sysbench`
 
 _Instructions are courtesy of [haydenjames](https://github.com/haydenjames/bench-scripts/blob/master/README.md)_
