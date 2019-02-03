@@ -70,16 +70,20 @@ There are a near-infinite number of possible server configurations. We are provi
 
 ## Benchmarking of DigitalOcean Droplets
 
-[Nench](https://github.com/n-st/nench) and [Sysbench](https://github.com/akopytov/sysbench) were used for benchmarking purposes. Nench can be called with a curl or wget command, and Sysbench can be installed via 
-`apt-get install sysbench` (run update/upgrade if necessary). Instructions are courtesy of [haydenjames](https://github.com/haydenjames/bench-scripts/blob/master/README.md)
+[Nench](https://github.com/n-st/nench) and [Sysbench](https://github.com/akopytov/sysbench) were used for benchmarking purposes. 
+* Nench can be called with the curl command below
+* Sysbench can be installed via:
+> curl -s https://packagecloud.io/install/repositories/akopytov/sysbench/script.deb.sh | sudo bash\
+> apt install sysbench\
+Instructions are courtesy of [haydenjames](https://github.com/haydenjames/bench-scripts/blob/master/README.md)
 
 Nench tests a whole suite of parameters, we are most interested in the IOPS test for the SSDs.
 
-Sysbench also has many possible tests. We will be using the utility to test the CPU performance and the sustained SSD access speeds. Prime number search tests the outright speed of the CPU and does not utilize things like hardware-accelerated encryption, making it a suitable performance test.
+Sysbench also has many possible tests. We will be using the utility to test the CPU performance. Prime number search tests the outright speed of the CPU and does not utilize things like hardware-accelerated encryption, making it a suitable performance test.
 
 Built-in Linux data duplicator (dd) utility is used to test drive speed and overall write times.
 
-**Benchmarking performed using Ubuntu 16.04 | Sysbench v0.4.12**
+**Benchmarking performed using Ubuntu 16.04 | Sysbench v1.0.16**
 
 ### Nench
 
@@ -93,8 +97,8 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ![Sysbench example](https://cdn.discordapp.com/attachments/406558417386471424/539873107075268629/unknown.png)
 
-* Command: `sysbench --test=cpu --num-threads=8 --cpu-max-prime=60000 run` **Change --num-threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
-* Check: Test execution summary -> total time
+* Command: `sysbench --test=cpu --threads=8 --cpu-max-prime=60000 --time=20 run` **Change --threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
+* Check: events per second
 
 ### DD (data duplicator)
 
@@ -103,31 +107,25 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 * Command: `dd if=/dev/zero of=sb-io-test bs=1M count=10k conv=fdatasync; rm -rf sb-io-test`
 * Check: Drive speed
 
-## DigitalOcean Droplet benchmarking results
-
-These were some of the better results we captured from DigitalOcean Droplets during testing. There are variations depending on which virtualized CPU you are assigned. 
-
-![Droplet Benchmarking Results](https://cdn.discordapp.com/attachments/406558417386471424/539881400850186261/unknown.png)
-
 ***
 
 ## Minimum benchmarking requirements as captured from DO Droplets at each spec. tier.
 
-These minimum numbers are based on statistical analysis performed on roughly 12 different Droplets per tier. The requirements below cover the range of random Droplets out to ~2.5 standard deviations, capturing roughly 99% of possible Droplet creations. We will continue to add benchmarks to the sample population during testnet release and adjust requirements if necessary. The minimums will most likely not change much from the stated values below.
+These minimum numbers are based on statistical analysis performed on roughly 12 different Droplets per tier. The requirements below cover the range of random Droplets out to ~2 standard deviations. We will continue to add benchmarks to the sample population during testnet release and adjust requirements if necessary.
 
-> ### These specs are for Sysbench v0.4.12, which installs by default in Ubuntu 16. If you are using Ubuntu 18.xx, default Sysbench is different, and your benchmarks will not match those below. We will update benchmarking for Ubuntu 18 soon.
+> ### These specs are for Sysbench v1.0.16. Installation instructions are above.
 
 **BAMF (8vCore, 32GB RAM, 640GB SSD)**
-* CPU | Sysbench prime total time (60,000 max prime): **< 21 seconds**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 550**
 * SSD IOPS | Nench total iops: **> 700**
 * SSD speed | dd speed (count=10k): **> 200 MB/s**
 
 **Super (4vCore, 8GB RAM, 160GB SSD)**
-* CPU | Sysbench prime total time (60,000 max prime): **< 55 seconds**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 250**
 * SSD IOPS | Nench total iops: **> 700**
 * SSD speed | dd speed (count=10k): **> 200MB/s**
 
 **Basic (2vCore, 4GB RAM, 80GB SSD)**
-* CPU | Sysbench prime total time (60,000 max prime): **< 75 seconds**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 130**
 * SSD IOPS | Nench total iops: **> 700**
 * SSD speed | dd speed (count=10k): **> 200MB/s**
