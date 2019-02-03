@@ -73,8 +73,9 @@ There are a near-infinite number of possible server configurations. We are provi
 [Nench](https://github.com/n-st/nench) and [Sysbench](https://github.com/akopytov/sysbench) were used for benchmarking purposes. 
 * Nench can be called with the curl command below
 * Sysbench can be installed via:
-> curl -s https://packagecloud.io/install/repositories/akopytov/sysbench/script.deb.sh | sudo bash\
-> apt install sysbench\
+> $ curl -s https://packagecloud.io/install/repositories/akopytov/sysbench/script.deb.sh | sudo bash\
+> $ apt install sysbench\
+
 _Instructions are courtesy of [haydenjames](https://github.com/haydenjames/bench-scripts/blob/master/README.md)_
 
 Nench tests a whole suite of parameters, we are most interested in the IOPS test for the SSDs.
