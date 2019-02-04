@@ -2,7 +2,7 @@
 ## Downloads (as of 02Feb2019)
 
 [Swing Nodes Beta](https://zelcore.io/downloads/nodes/testnetv6/SwingWalletNodes.zip) <<<---Windows Swing
-### Huge thanks to Valter/Cabecinha83 for all his hard work on updating the ZelCash Swing Wallet
+### Huge thanks to Valter/Cabecinha84 for all his hard work on updating the ZelCash Swing Wallet
 
 ***
 
@@ -67,15 +67,7 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 
 ***
 1. Before launching Swing wallet, make sure you have the current daemon and CLI binaries placed in the Swing wallet folder (e.g. Windows: C:\Program Files\ZelCashSwingWallet\App).
-2. Ensure you have all the required parameters in your _zelcash.conf_ file. Add any parameters from below that are not in your config file.\
-`rpcuser=long random username`\
-`rpcpassword=longer random password`\
-`rpcallowip=127.0.0.1`\
-`server=1`\
-`daemon=1`\
-`txindex=1`\
-`logtimestamps=1`\
-`maxconnections=256`
+2. If you previously had a version of Swing or ZelCore Full Node running on your machine, backup the whole _zelcash_ folder and store securely in case any issues arise (E.g. Windows: C:\Users\YOURUSERNAME\AppData\Roaming\Zelcash).
 3. Launch _ZelCashSwingWalletUI_. Allow Swing time to initialize and sync.
 4. Go to _Own Addresses_ tab, and select _New T (Transparent) Address_ button to create a new address.
 ![new address](https://cdn.discordapp.com/attachments/406558417386471424/541761244806512661/new_address.PNG)
@@ -85,12 +77,13 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ![fund address](https://cdn.discordapp.com/attachments/406558417386471424/541761267640041485/fund_address.PNG)
 7. In the toolbar, select _ZelNodes_, then _New ZelNode_.
 ![new zelnode](https://cdn.discordapp.com/attachments/406558417386471424/541761196085346304/zelnodes_menu.PNG)
-8. Add your ZelNode information to the _Create ZelNode_ popup.
+8. Add your ZelNode information to the _Create ZelNode_ popup. Open up a Notepad file, or other note-taking resource.
 * **ZelNode Alias** - Can name the ZelNode anything you like (E.g.: _trial123Basic1_)
 * **Address (IP:Port Number)** - The IP address & port of your ZelNode VPS/server
-* **ZelNode Key** - Click the _Get Private Key_ to generate a new ZelNode Key
-* **ZelNode Output** - Click the _Get Outputs_ button. Swing will automatically populate the dropdown with transactions that match the collateral for an address (E.g. after you send EXACTLY 10,000 Zel to an address for a Basic, etc.)
+* **ZelNode Key** - Swing will auto-populate this field
+* **ZelNode Output** - Swing will automatically populate the dropdown with transactions that match the collateral for an address (E.g. after you send EXACTLY 10,000 Zel to an address for a Basic, etc.).
 _ZelNode Address_ and _ZelNode Amount_ will auto-populate so you can ensure you chose the correct _ZelNode Output_ for the ZelNode tier you want to set up.
+* _Copy all this information into Notepad for use later when setting up ZelNode VPS/server._
 ![ZelNode setup](https://cdn.discordapp.com/attachments/406558417386471424/541764044609290240/zelnode_setup.PNG)
 9. Click _Save_.
 10. Swing wallet will display a message that your ZelNode was added and the _zelnode.conf_ file was generated.\
@@ -99,3 +92,5 @@ _ZelNode Address_ and _ZelNode Amount_ will auto-populate so you can ensure you 
 12. Quit and restart the Swing wallet (in toolbar, Main -> Quit. Relaunch the Swing wallet).
 13. Upon launch, a popup will ask to reindex. Select the _Yes, reindex_ option. Allow up to 2 minutes for Swing to close and restart. Let the wallet launch and sync.
 14. Follow the Wiki page for setting up your VPS/server and the required config files.
+15. Once everything is ready to activate, Click the **ZelNodes** tab, on the left field, find the ZelNode you wish to start, right click, and select _Start ZelNode_.
+![start zelnode](https://cdn.discordapp.com/attachments/406558417386471424/541761231850045457/start_zelnode.PNG)
