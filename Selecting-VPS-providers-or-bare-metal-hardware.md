@@ -1,5 +1,16 @@
 ## Here are a few pointers and thoughts about selecting the right VPS provider/tier and personal hardware.
 
+### A list of recommended/not recommended VPS providers. DYOR! A VPS from the recommended list doesn't necessarily mean it will pass benchmarks.
+
+* Recommended:
+    * DigitalOcean
+    * AWS
+    * Linode
+    * Vultr
+
+* Not Recommended:
+    * Contabo
+
 > _**If you select DigitalOcean as your VPS provider, please consider using the ZelCash referral code to help with our ZelCore infrastructure monthly costs: [https://m.do.co/c/c9c22684c5db](https://m.do.co/c/c9c22684c5db)**_
 
 1. **Not all VPS providers are the same. Typically you will get what you pay for.** E.g. a BAMF-tier VPS from a provider for $50/month will almost assuredly not perform the same as one that costs $150/month. Either the cheaper provider will supply older equipment, or their infrastructure is split up over many more users, giving you less overall performance in the long run.
