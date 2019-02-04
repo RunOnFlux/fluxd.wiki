@@ -13,6 +13,8 @@
 
 > _**If you select DigitalOcean as your VPS provider, please consider using the ZelCash referral code to help with our ZelCore infrastructure monthly costs: [https://m.do.co/c/c9c22684c5db](https://m.do.co/c/c9c22684c5db)**_
 
+***
+
 1. **Not all VPS providers are the same. Typically you will get what you pay for.** E.g. a BAMF-tier VPS from a provider for $50/month will almost assuredly not perform the same as one that costs $150/month. Either the cheaper provider will supply older equipment, or their infrastructure is split up over many more users, giving you less overall performance in the long run.
 
 2. You cannot run multiple nodes on hardware spec'd for a single node. E.g. you won't pass benchmarking trying to run 2+ BAMFs on a VPS with 8vCore-32GB RAM, etc. Doing so will cause your node to deactivate and possibly lead to an IP ban if too many benchmark events are failed.
