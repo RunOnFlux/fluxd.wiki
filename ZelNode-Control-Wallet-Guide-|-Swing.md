@@ -68,13 +68,13 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ***
 1. Before launching Swing wallet, make sure you have the current daemon and CLI binaries placed in the Swing wallet folder (e.g. Windows: C:\Program Files\ZelCashSwingWallet\App).
 2. Ensure you have all the required parameters in your _zelcash.conf_ file. Add any parameters from below that are not in your config file.
-`rpcuser=long random username`
-`rpcpassword=longer random password`
-`rpcallowip=127.0.0.1`
-`server=1`
-`daemon=1`
-`txindex=1`
-`logtimestamps=1`
+`rpcuser=long random username`\
+`rpcpassword=longer random password`\
+`rpcallowip=127.0.0.1`\
+`server=1`\
+`daemon=1`\
+`txindex=1`\
+`logtimestamps=1`\
 `maxconnections=256`
 3. Launch _ZelCashSwingWalletUI_. Allow Swing time to initialize and sync.
 4. Go to _Own Addresses_ tab, and select _New T (Transparent) Address_ button to create a new address.
