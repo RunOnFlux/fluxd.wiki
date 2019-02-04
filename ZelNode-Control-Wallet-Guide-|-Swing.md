@@ -1,4 +1,4 @@
-## BETA BETA BETA
+## BETA BETA BETA - In Progress
 ## Downloads (as of 02Feb2019)
 
 [Swing Nodes Beta](https://zelcore.io/downloads/nodes/testnetv6/SwingWalletNodes.zip) <<<---Windows Swing
@@ -68,14 +68,14 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ***
 1. Before launching Swing wallet, make sure you have the current daemon and CLI binaries placed in the Swing wallet folder (e.g. Windows: C:\Program Files\ZelCashSwingWallet\App).
 2. Ensure you have all the required parameters in your _zelcash.conf_ file. Add any parameters from below that are not in your config file.
-`rpcuser=long random username
-rpcpassword=longer random password
-rpcallowip=127.0.0.1
-server=1
-daemon=1
-txindex=1
-logtimestamps=1
-maxconnections=256`
+`rpcuser=long random username`
+`rpcpassword=longer random password`
+`rpcallowip=127.0.0.1`
+`server=1`
+`daemon=1`
+`txindex=1`
+`logtimestamps=1`
+`maxconnections=256`
 3. Launch _ZelCashSwingWalletUI_. Allow Swing time to initialize and sync.
 4. Go to _Own Addresses_ tab, and select _New T (Transparent) Address_ button to create a new address.
 ![new address](https://cdn.discordapp.com/attachments/406558417386471424/541761244806512661/new_address.PNG)
@@ -93,8 +93,9 @@ maxconnections=256`
 _ZelNode Address_ and _ZelNode Amount_ will auto-populate so you can ensure you chose the correct _ZelNode Output_ for the ZelNode tier you want to set up.
 ![ZelNode setup](https://cdn.discordapp.com/attachments/406558417386471424/541764044609290240/zelnode_setup.PNG)
 9. Click _Save_.
-10. Swing wallet will display a message that your ZelNode was added and the _zelnode.conf_ file was generated.
+10. Swing wallet will display a message that your ZelNode was added and the _zelnode.conf_ file was generated.\
 ![copy zelnode.conf](https://cdn.discordapp.com/attachments/406558417386471424/541761286741164034/zelnode_conf_file.PNG)
 11. Copy the _zelnode.conf_ file into the zelcash/testnet6/ folder.
 12. Quit and restart the Swing wallet (in toolbar, Main -> Quit. Relaunch the Swing wallet).
 13. Upon launch, a popup will ask to reindex. Select the _Yes, reindex_ option. Allow up to 2 minutes for Swing to close and restart. Let the wallet launch and sync.
+14. Follow the Wiki page for setting up your VPS/server and the required config files.
