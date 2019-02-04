@@ -1,4 +1,4 @@
-## BETA BETA BETA - TESTNET
+## BETA, BETA, BETA! - TESTNET!
 ## Downloads (as of 02Feb2019)
 
 [ZelCore Full Node BETA](https://zelcore.io/downloads/nodes/testnetv6/zelcoreNodes.exe) <<<---Portable Windows version only
