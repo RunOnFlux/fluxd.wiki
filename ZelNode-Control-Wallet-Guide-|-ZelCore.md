@@ -48,6 +48,7 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 ### (Windows, ZelCore Full Node as control wallet)
 
 1. Launch ZelCore, select **TEST COIN** asset (add asset to Portfolio if its not there), and launch Full Node mode.
+![testnet coin](https://cdn.discordapp.com/attachments/406558417386471424/542051098886799360/unknown.png)
 2. Wait for Full Node to initialize, select **Launch Test Coin** and allow wallet to fully sync to 100%.
 3. Select **Tools**, then **Open ZelNodes management**.
 ![zelnodes management](https://cdn.discordapp.com/attachments/540391965250945032/540393190444892161/unknown.png)
