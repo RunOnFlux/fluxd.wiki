@@ -43,7 +43,7 @@ Enter ANYNAME's password
 1. `$./zcutil/build.sh -j$(nproc)`
 1. `$ mkdir ~/.zelcash` \
 `$ echo "rpcuser=username" >> ~/.zelcash/zelcash.conf` \
-`$ echo "rpcpassword=`head -c 32 /dev/urandom | base64`" >> ~/.zelcash/zelcash.conf` \
+`$ echo "rpcpassword=\`head -c 32 /dev/urandom | base64\`" >> ~/.zelcash/zelcash.conf` \
 `$ echo "rpcallowip=127.0.0.1" >> ~/.zelcash/zelcash.conf` \
 `$ echo "listen=1" >> ~/.zelcash/zelcash.conf` \
 `$ echo "server=1" >> ~/.zelcash/zelcash.conf` \
