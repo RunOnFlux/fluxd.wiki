@@ -41,8 +41,9 @@ Enter ANYNAME's password
 1. `$ cd zelcash`
 1. `$ git checkout beta_nodes`
 1. `$./zcutil/build.sh -j$(nproc)`
-1. `$ mkdir ~/.zelcash` \
+1.
 ```
+$ mkdir ~/.zelcash
 $ echo "rpcuser=username" >> ~/.zelcash/zelcash.conf
 $ echo "rpcpassword='head -c 32 /dev/urandom | base64'" >> ~/.zelcash/zelcash.conf
 $ echo "rpcallowip=127.0.0.1" >> ~/.zelcash/zelcash.conf
@@ -66,16 +67,18 @@ Format of above string: **[ZelnodeName] [ZelNode IP address:port] [ZelNode priva
 1. `$ ./src/zelcash-cli stop`
 1. `$ sudo nano ~/.zelcash/zelcash.conf`
 1. Add any lines from below that are not in your zelcash.conf file. \
-`rpcuser=type a random long username` \
-`rpcpassword=type a random long password` \
-`rpcallowip=127.0.0.1` \
-`zelnode=1` \
-`zelnodeprivkey=YOURZELNODEPRIVATEKEY` \
-`listen=1` \
-`server=1` \
-`daemon=1 `\
-`externalip=your server/vps ip` \
-`bind=your server/vps ip`
+```
+rpcuser=type a random long username
+rpcpassword=type a random long password
+rpcallowip=127.0.0.1
+zelnode=1
+zelnodeprivkey=YOURZELNODEPRIVATEKEY
+listen=1
+server=1
+daemon=1
+externalip=your server/vps ip
+bind=your server/vps ip
+```
 1. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
 1. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match.
 1. `$ ./src/zelcash-cli` 
