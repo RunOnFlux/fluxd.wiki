@@ -38,7 +38,9 @@ Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very sim
 
 1. `$ sudo apt-get update && apt-get upgrade -y`
 2. `$ sudo reboot -n`, allow system 60 seconds to reboot, then log back into VPS via console or terminal program.
-3. `$ sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python python-zmq zlib1g-dev wget curl bsdmainutils automake nano`
+3. `$ sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib \
+autoconf libtool ncurses-dev unzip git python python-zmq \
+zlib1g-dev wget curl bsdmainutils automake nano`
 4. `$ git clone https://github.com/zelcash/zelcash.git`
 5. `$ cd zelcash`
 6. `$ git checkout beta_nodes`
