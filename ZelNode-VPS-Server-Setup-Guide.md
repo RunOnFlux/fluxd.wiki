@@ -1,6 +1,6 @@
 ## BETA BETA BETA - In Progress
 
-### Many thanks to Zel Community Member **Marrych** for compiling this guide.
+### Many thanks to Zel Community Member **_Marrych_** for compiling this guide.
 
 ***
 In case you don't want to build from source: \
