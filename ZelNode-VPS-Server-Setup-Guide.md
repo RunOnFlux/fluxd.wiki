@@ -24,7 +24,7 @@ https://github.com/zelcash/zelcash/tree/beta_nodes
 Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very similar but could have slight differences.
 ***
 
-### Your VPS/server should be setup at this point. You can follow OrthoReb's guide for creating a DigitalOcean Droplet. For other VPS providers, follow their setup instructions and use either the dashboard console or sign into your VPS with a terminal, like Putty. Create a non-root user: \
+### Your VPS/server should be setup at this point. You can follow OrthoReb's guide for creating a DigitalOcean Droplet. For other VPS providers, follow their setup instructions and use either the dashboard console or sign into your VPS with a terminal, like Putty. Create a non-root user:
 `$ adduser ANYNAME` \
 Enter your new password \
 Click enter through the user info, then `Y` to confirm. \
