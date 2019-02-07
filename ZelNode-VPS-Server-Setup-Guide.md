@@ -42,16 +42,18 @@ Enter ANYNAME's password
 1. `$ git checkout beta_nodes`
 1. `$./zcutil/build.sh -j$(nproc)`
 1. `$ mkdir ~/.zelcash` \
-`$ echo "rpcuser=username" >> ~/.zelcash/zelcash.conf` \
-`$ echo "rpcpassword=\`head -c 32 /dev/urandom | base64\`" >> ~/.zelcash/zelcash.conf` \
-`$ echo "rpcallowip=127.0.0.1" >> ~/.zelcash/zelcash.conf` \
-`$ echo "listen=1" >> ~/.zelcash/zelcash.conf` \
-`$ echo "server=1" >> ~/.zelcash/zelcash.conf` \
-`$ echo "daemon=1" >> ~/.zelcash/zelcash.conf` \
-`$ echo "logtimestamps=1" >> ~/.zelcash/zelcash.conf` \
-`$ echo "testnet=1" >> ~/.zelcash/zelcash.conf` \
-`$ echo "txindex=1" >> ~/.zelcash/zelcash.conf` \
-`$ echo "addnode=testnetnodes.zel.cash" >> ~/.zelcash/zelcash.conf`
+```
+$ echo "rpcuser=username" >> ~/.zelcash/zelcash.conf
+$ echo "rpcpassword='head -c 32 /dev/urandom | base64'" >> ~/.zelcash/zelcash.conf
+$ echo "rpcallowip=127.0.0.1" >> ~/.zelcash/zelcash.conf
+$ echo "listen=1" >> ~/.zelcash/zelcash.conf
+$ echo "server=1" >> ~/.zelcash/zelcash.conf
+$ echo "daemon=1" >> ~/.zelcash/zelcash.conf
+$ echo "logtimestamps=1" >> ~/.zelcash/zelcash.conf
+$ echo "testnet=1" >> ~/.zelcash/zelcash.conf
+$ echo "txindex=1" >> ~/.zelcash/zelcash.conf
+$ echo "addnode=testnetnodes.zel.cash" >> ~/.zelcash/zelcash.conf
+```
 1. `$ ./src/zelcashd`
 1. While the VPS daemon loads and syncs, follow one of the ZelNode Control Wallet Setup Guides (ZelCore, Swing, or CLI) to collateralize your ZelCash in your desired address and to generate the necessary line for your zelnode.conf file on your VPS/server. It should look similar to this: 
 > ZelNode1 168.104.100.190:26125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0 
