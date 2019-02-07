@@ -53,8 +53,8 @@ Enter ANYNAME's password
 `$ echo "txindex=1" >> ~/.zelcash/zelcash.conf` \
 `$ echo "addnode=testnetnodes.zel.cash" >> ~/.zelcash/zelcash.conf`
 1. `$ ./src/zelcashd`
-1. While the VPS daemon loads and syncs, follow one of the ZelNode Control Wallet Setup Guides (ZelCore, Swing, or CLI) to collateralize your ZelCash in your desired address and to generate the necessary line for your zelnode.conf file on your VPS/server. It should look similar to this: \
-> ZelNode1 168.104.100.190:26125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0 \
+1. While the VPS daemon loads and syncs, follow one of the ZelNode Control Wallet Setup Guides (ZelCore, Swing, or CLI) to collateralize your ZelCash in your desired address and to generate the necessary line for your zelnode.conf file on your VPS/server. It should look similar to this: 
+> ZelNode1 168.104.100.190:26125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0 
 
 Format of above string: **[ZelnodeName] [ZelNode IP address:port] [ZelNode private key] [ZelNode output] [ZelNode output digit]**
 
@@ -64,16 +64,16 @@ Format of above string: **[ZelnodeName] [ZelNode IP address:port] [ZelNode priva
 1. `$ ./src/zelcash-cli stop`
 1. `$ sudo nano ~/.zelcash/zelcash.conf`
 1. Add any lines from below that are not in your zelcash.conf file. \
-`rpcuser=type a random long username \
-rpcpassword=type a random long password \
-rpcallowip=127.0.0.1 \
-zelnode=1 \
-zelnodeprivkey=YOURZELNODEPRIVATEKEY \
-listen=1 \
-server=1 \
-daemon=1 \
-externalip=your server/vps ip \
-bind=your server/vps ip`
+`rpcuser=type a random long username` \
+`rpcpassword=type a random long password` \
+`rpcallowip=127.0.0.1` \
+`zelnode=1` \
+`zelnodeprivkey=YOURZELNODEPRIVATEKEY` \
+`listen=1` \
+`server=1` \
+`daemon=1 `\
+`externalip=your server/vps ip` \
+`bind=your server/vps ip`
 1. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
 1. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match.
 1. `$ ./src/zelcash-cli` 
