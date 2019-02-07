@@ -36,7 +36,7 @@ Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very sim
 ### Build the daemon from source, configure and sync the daemon, configure ZelNode
 > Steps 1-7 are for building from source. If you download the pre-compiled binaries, skip to step 8.
 
-1. `$ apt-get update && apt-get upgrade -y`
+1. `$ sudo apt-get update && apt-get upgrade -y`
 2. `$ sudo reboot -n`, allow system 60 seconds to reboot, then log back into VPS via console or terminal program.
 3. `$ sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python python-zmq zlib1g-dev wget curl bsdmainutils automake nano`
 4. `$ git clone https://github.com/zelcash/zelcash.git`
