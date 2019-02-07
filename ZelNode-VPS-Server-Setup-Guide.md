@@ -73,10 +73,10 @@ listen=1 \
 server=1 \
 daemon=1 \
 externalip=your server/vps ip \
-bind=your server/vps ip
+bind=your server/vps ip`
 1. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
 1. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match.
-1. `$ ./src/zelcash-cli 
+1. `$ ./src/zelcash-cli` 
 1. `$ ./src/zelcash-cli startzelnode local false` \
 Now you have activated the ZelNode on both the Control Wallet and VPS/Server.
 ### The ZelNodes take time to activate on the network. Your Node should show up as status "Pre_Enabled" within 20 minutes. The status will change to "Enabled" within 2-3 hours.
