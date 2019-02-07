@@ -76,8 +76,8 @@ zelnodeprivkey=YOURZELNODEPRIVATEKEY
 listen=1
 server=1
 daemon=1
-externalip=your server/vps ip
-bind=your server/vps ip
+externalip=your VPS/server ip (no port)
+bind=your VPS/server ip (no port)
 ```
 1. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
 1. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match.
