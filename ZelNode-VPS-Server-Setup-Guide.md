@@ -32,6 +32,8 @@ Click enter through the user info, then `Y` to confirm. \
 `$ su ANYNAME` \
 Enter ANYNAME's password
 
+***
+
 > Steps 1-7 are for building from source. If you download the pre-compiled binaries, skip to step 8.
 
 1. `$ apt-get update && apt-get upgrade -y`
