@@ -33,7 +33,7 @@ Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very sim
 * Enter ANYNAME's password
 
 ***
-### Build the daemon from source.
+### Build the daemon from source, configure and sync the daemon, configure ZelNode
 > Steps 1-7 are for building from source. If you download the pre-compiled binaries, skip to step 8.
 
 1. `$ apt-get update && apt-get upgrade -y`
