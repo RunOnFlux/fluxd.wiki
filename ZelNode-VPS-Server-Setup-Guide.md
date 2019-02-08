@@ -49,10 +49,11 @@ Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very sim
 ```
 $ mkdir ~/.zelcash echo "rpcuser=username" >> ~/.zelcash/zelcash.conf echo "rpcpassword='head -c 32 /dev/urandom | base64'" >> ~/.zelcash/zelcash.conf echo "rpcallowip=127.0.0.1" >> ~/.zelcash/zelcash.conf echo "listen=1" >> ~/.zelcash/zelcash.conf echo "server=1" >> ~/.zelcash/zelcash.conf echo "daemon=1" >> ~/.zelcash/zelcash.conf echo "logtimestamps=1" >> ~/.zelcash/zelcash.conf echo "testnet=1" >> ~/.zelcash/zelcash.conf echo "txindex=1" >> ~/.zelcash/zelcash.conf echo "addnode=testnetnodes.zel.cash" >> ~/.zelcash/zelcash.conf
 ```
-9. `$ ./src/zelcashd` Allow the daemon time to sync.
-10. `$ ./src/zelcash-cli stop`
-11. `$ sudo nano ~/.zelcash/zelcash.conf`
-12. Add any lines from below that are not in your zelcash.conf file. \
+9. `$ ./zcutil/fetch-params.sh`
+10. `$ ./src/zelcashd` Allow the daemon time to sync.
+11. `$ ./src/zelcash-cli stop`
+12. `$ sudo nano ~/.zelcash/zelcash.conf`
+13. Add any lines from below that are not in your zelcash.conf file. \
 ```
 rpcuser=type a random long username
 rpcpassword=type a random long password
@@ -65,11 +66,11 @@ daemon=1
 externalip=your VPS/server ip (no port)
 bind=your VPS/server ip (no port)
 ```
-13. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
-14. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match.
-15. `$ ./src/zelcash-cli` 
-16. `$ ./src/zelcash-cli startzelnode local false` \
+14. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
+15. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match.
+16. `$ ./src/zelcash-cli` 
+17. `$ ./src/zelcash-cli startzelnode local false` \
 You have activated the ZelNode on the VPS/Server. 
-17. Now activate the ZelNode in your Control Wallet.
+18. Now activate the ZelNode in your Control Wallet.
 **It takes 15 confirmations for your ZelNode output to confirm.
 ### The ZelNodes take time to activate on the network. Your Node should show up as status "Pre_Enabled" within 20 minutes. The status will change to "Enabled" within 2-3 hours.
