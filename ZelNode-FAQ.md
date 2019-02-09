@@ -1,8 +1,8 @@
 # Under Construction
 
 * Directory paths for control wallets on testnet: \
-**Windows:** `C:\Users\YOURUSERNAME\AppData\Roaming\Zelcash\testnet6`
-**MacOS:** `~/Library/Application Support/zelcash/testnet6`
+**Windows:** `C:\Users\YOURUSERNAME\AppData\Roaming\Zelcash\testnet6` \
+**MacOS:** `~/Library/Application Support/zelcash/testnet6` \
 **Linux:** `~/.zelcash/testnet6`
 
 testnet6 folder holds your testnet wallet.dat and zelnode.conf files. \Zelcash\ folder holds the zelcash.conf file.
