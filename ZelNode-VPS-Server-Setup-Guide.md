@@ -67,10 +67,9 @@ externalip=your VPS/server ip (no port)
 bind=your VPS/server ip (no port)
 ```
 14. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
-15. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match.
-16. `$ ./src/zelcash-cli` 
-17. `$ ./src/zelcash-cli startzelnode local false` \
+15. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match. 
+16. `$ ./src/zelcash-cli startzelnode local false` \
 You have activated the ZelNode on the VPS/Server. 
-18. Now activate the ZelNode in your Control Wallet.
+17. Now activate the ZelNode in your Control Wallet.
 **It takes 15 confirmations for your ZelNode output to confirm.
 ### The ZelNodes take time to activate on the network. Your Node should show up as status "Pre_Enabled" within 20 minutes. The status will change to "Enabled" within 2-3 hours.
