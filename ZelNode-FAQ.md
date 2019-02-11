@@ -21,5 +21,5 @@ ZELNODE_VIN_SPENT = Zelnode's vin (collateral transaction) is found to be spent
 ### "Not capable zelnode: Hot node, waiting for remote activation"
 The start zelnode command from the control wallet was not seen by the ZelNode. Start the node again via the control wallet, then run `zelcash-cli startzelnode local false` again on the ZelNode VPS/server.
 
-### ECONNREFUSED 127.0.0.1 \
+### ECONNREFUSED 127.0.0.1
 The daemon and CLI are having trouble communicating. Make sure you have `testnet=1` in your zelcash.conf file.
