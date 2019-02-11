@@ -9,7 +9,7 @@ testnet6 folder holds your testnet wallet.dat and zelnode.conf files. \Zelcash\ 
 
 ***
 
-* ZelNode Status Definitions: \
+### ZelNode Status Definitions:
 ```
 ZELNODE_PRE_ENABLED = Zelnode has been turned on but hasn't been active enough to be considered ENABLED. 
 ZELNODE_ENABLED = Zelnode has been through the PRE ENABLED phase and has maintained pings with the network. 
