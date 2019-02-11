@@ -44,7 +44,7 @@ Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very sim
 4. `$ git clone https://github.com/zelcash/zelcash.git`
 5. `$ cd zelcash`
 6. `$ git checkout beta_nodes`
-7. `$./zcutil/build.sh -j$(nproc)`
+7. `$./zcutil/build.sh -j$(nproc)`  Wait for build to finish (will take a while).
 8. Copy, paste, and execute this entire block of code.
 ```
 mkdir ~/.zelcash
