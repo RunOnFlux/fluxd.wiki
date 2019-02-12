@@ -45,20 +45,18 @@ Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very sim
 5. `$ cd zelcash`
 6. `$ git checkout beta_nodes`
 7. `$./zcutil/build.sh -j$(nproc)`  Wait for build to finish (will take a while).
-8. Copy, paste, and execute this entire block of code.
-```
-mkdir ~/.zelcash
-echo "rpcuser=username" >> ~/.zelcash/zelcash.conf
-echo "rpcpassword=`head -c 32 /dev/urandom | base64`" >> ~/.zelcash/zelcash.conf
-echo "rpcallowip=127.0.0.1" >> ~/.zelcash/zelcash.conf
-echo "listen=1" >> ~/.zelcash/zelcash.conf
-echo "server=1" >> ~/.zelcash/zelcash.conf
-echo "daemon=1" >> ~/.zelcash/zelcash.conf
-echo "logtimestamps=1" >> ~/.zelcash/zelcash.conf
-echo "testnet=1" >> ~/.zelcash/zelcash.conf
-echo "txindex=1" >> ~/.zelcash/zelcash.conf
-echo "addnode=testnetnodes.zel.cash" >> ~/.zelcash/zelcash.conf
-```
+8. Copy, paste, and execute each line separately.\
+```mkdir ~/.zelcash```\
+```echo "rpcuser=username" >> ~/.zelcash/zelcash.conf```\
+```echo "rpcpassword=`head -c 32 /dev/urandom | base64`" >> ~/.zelcash/zelcash.conf```\
+```echo "rpcallowip=127.0.0.1" >> ~/.zelcash/zelcash.conf```\
+```echo "listen=1" >> ~/.zelcash/zelcash.conf```\
+```echo "server=1" >> ~/.zelcash/zelcash.conf```\
+```echo "daemon=1" >> ~/.zelcash/zelcash.conf```\
+```echo "logtimestamps=1" >> ~/.zelcash/zelcash.conf```\
+```echo "testnet=1" >> ~/.zelcash/zelcash.conf```\
+```echo "txindex=1" >> ~/.zelcash/zelcash.conf```\
+```echo "addnode=testnetnodes.zel.cash" >> ~/.zelcash/zelcash.conf```
 9. `$ ./zcutil/fetch-params.sh`
 10. `$ ./src/zelcashd` Allow the daemon time to sync.
 11. `$ ./src/zelcash-cli stop`
