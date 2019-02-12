@@ -65,7 +65,7 @@ echo "addnode=testnetnodes.zel.cash" >> ~/.zelcash/zelcash.conf
 ### Now is the time to set up your Control Wallet. The process will have you generate your zelnode private key (not the same as your collateral address private key), and the zelnode priv key is needed for the following steps. Come back here after setting up your Control Wallet. 
 [ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-ZelCore) \
 [Swing Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-Swing) \
-[CLI Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-CLI)
+[CLI Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-CLI) \
 12. `$ sudo nano ~/.zelcash/zelcash.conf`
 13. Add any lines from below that are not in your zelcash.conf file. \
 ```
@@ -84,7 +84,7 @@ bind=your VPS/server ip (no port)
 15. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match. 
 16. `$ ./src/zelcash-cli startzelnode local false` \
 You have activated the ZelNode on the VPS/Server. 
-### If the ZelNode outputs "Hot Node" warning, start ZelNode in your Control Wallet, then perform the above step to start ZelNode on your VPS/server. It can take 15 confirmations for your control wallet start command to process.  
+**If the ZelNode outputs "Hot Node" warning, start ZelNode in your Control Wallet, then perform the above step to start ZelNode on your VPS/server. It can take 15 confirmations for your control wallet start command to process. ** 
 17. Now start the ZelNode in your Control Wallet following instructions from the Control Wallet wiki for your selected wallet platform.\
 **If your control wallet outputs "successful" for starting the ZelNode, don't try to start it again. Start your ZelNode on your VPS/server until receiving a "successful" message.**
 **It takes 15 confirmations for your ZelNode output to confirm.**
