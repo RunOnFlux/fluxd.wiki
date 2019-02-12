@@ -83,8 +83,8 @@ bind=your VPS/server ip (no port)
 14. `CTRL+X`, then `Y` to exit and save your zelcash.conf file.
 15. `$ ./src/zelcashd` Allow time for the daemon to sync. You can check the block height with `./src/zelcash-cli getinfo` and check the height against the block explorer (testnetnodes.zel.cash). Daemon is synced when block heights match. 
 16. `$ ./src/zelcash-cli startzelnode local false` \
-You have activated the ZelNode on the VPS/Server. 
-**If the ZelNode outputs "Hot Node" warning, start ZelNode in your Control Wallet, then perform the above step to start ZelNode on your VPS/server. It can take 15 confirmations for your control wallet start command to process. ** 
+You have activated the ZelNode on the VPS/Server. \
+**If the ZelNode outputs "Hot Node" warning, start ZelNode in your Control Wallet, then perform the above step to start ZelNode on your VPS/server. It can take 15 confirmations for your control wallet start command to process.** 
 17. Now start the ZelNode in your Control Wallet following instructions from the Control Wallet wiki for your selected wallet platform.\
 **If your control wallet outputs "successful" for starting the ZelNode, don't try to start it again. Start your ZelNode on your VPS/server until receiving a "successful" message.**
 **It takes 15 confirmations for your ZelNode output to confirm.**
