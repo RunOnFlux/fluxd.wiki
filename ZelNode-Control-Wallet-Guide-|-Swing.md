@@ -86,10 +86,10 @@ _ZelNode Address_ and _ZelNode Amount_ will auto-populate so you can ensure you 
 * _Copy all this information into Notepad for use later when setting up ZelNode VPS/server._
 ![ZelNode setup](https://cdn.discordapp.com/attachments/406558417386471424/541764044609290240/zelnode_setup.PNG)
 9. Click _Save_.
-10. Swing wallet will display a message that your ZelNode was added and the _zelnode.conf_ file was generated.\
-![copy zelnode.conf](https://cdn.discordapp.com/attachments/406558417386471424/541761286741164034/zelnode_conf_file.PNG)
+10. Swing wallet will display a message that your ZelNode was added and the zelnode.conf file and that the wallet needs to be restarted and reindexed if its your first node.\
+![copy zelnode.conf](https://cdn.discordapp.com/attachments/406558417386471424/546008456377925663/unknown.png)
 11. Copy the _zelnode.conf_ file into the zelcash/testnet6/ folder.
-12. Quit and restart the Swing wallet (in toolbar, Main -> Quit. Relaunch the Swing wallet).
+12. Press ""Yes" to quit and restart the Swing wallet.
 13. Upon launch, a popup will ask to reindex. Select the _Yes, reindex_ option. Allow up to 2 minutes for Swing to close and restart. Let the wallet launch and sync.
 14. Follow the Wiki page for setting up your VPS/server and the required config files.
 15. Once everything is ready to activate, Click the **ZelNodes** tab, on the left field, find the ZelNode you wish to start, right click, and select _Start ZelNode_.
