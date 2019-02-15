@@ -1,7 +1,7 @@
 ## BETA BETA BETA - In Progress
-## Downloads (as of 02Feb2019)
+## Downloads (as of 15Feb2019)
 
-[Swing Nodes Beta](https://zelcore.io/downloads/nodes/testnetv6/SwingWalletNodes.zip) <<<---Windows Swing
+[Swing Nodes Beta](https://zelcore.io/downloads/nodes/Swing.zip) <<<---Windows Swing
 ### Huge thanks to Valter/Cabecinha84 for all his hard work on updating the ZelCash Swing Wallet
 
 ***
