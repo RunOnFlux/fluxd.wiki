@@ -83,7 +83,7 @@ _The VPS will run the ZelNodes daemon with a fully synced copy of the chain data
 * **ZelNode Key** - Swing will auto-populate this field
 * **ZelNode Output** - Swing will automatically populate the dropdown with transactions that match the collateral for an address (E.g. after you send EXACTLY 10,000 Zel to an address for a Basic, etc.).
 _ZelNode Address_ and _ZelNode Amount_ will auto-populate so you can ensure you chose the correct _ZelNode Output_ for the ZelNode tier you want to set up.
-* _Copy all this information into Notepad for use later when setting up ZelNode VPS/server._
+* _Copy the ZelNode Key into Notepad for use later when setting up ZelNode VPS/server._
 ![ZelNode setup](https://cdn.discordapp.com/attachments/406558417386471424/541764044609290240/zelnode_setup.PNG)
 9. Click _Save_.
 10. Swing wallet will display a message that your ZelNode was added and the zelnode.conf file and that the wallet needs to be restarted and reindexed if its your first node.\
