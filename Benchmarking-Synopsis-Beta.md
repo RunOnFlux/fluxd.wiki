@@ -87,7 +87,7 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 **Benchmarking performed using Ubuntu 16.04 | Sysbench v1.0.16**
 
-### Nench
+## Nench
 
 ![Nench example](https://cdn.discordapp.com/attachments/406558417386471424/539872827881422867/unknown.png)
 
@@ -95,14 +95,14 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 * Check: ioping: sequential read speed -> iops
 * Can also check your bandwidth to multiple high speed servers
 
-### Sysbench
+## Sysbench
 
 ![Sysbench example](https://cdn.discordapp.com/attachments/406558417386471424/541503551072108545/unknown.png)
 
 * Command: `sysbench --test=cpu --threads=8 --cpu-max-prime=60000 --time=20 run` **Change --threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
 * Check: events per second
 
-### DD (data duplicator)
+## DD (data duplicator)
 
 ![dd example](https://cdn.discordapp.com/attachments/406558417386471424/539878423879745537/unknown.png)
 
