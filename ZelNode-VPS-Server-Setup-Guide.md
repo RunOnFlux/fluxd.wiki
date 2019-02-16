@@ -45,7 +45,7 @@ Steps below are using Ubuntu 16. If you use Ubuntu 18 the steps will be very sim
 5. `cd zelcash`
 6. `git checkout beta_nodes`
 7. `./zcutil/build.sh -j$(nproc)`  Wait for build to finish (will take a while).
-8. Copy, paste, and execute each line separately.\
+8. Copy, paste, and execute this whole block together.\
 ```
 mkdir ~/.zelcash
 echo "rpcuser=username" >> ~/.zelcash/zelcash.conf
