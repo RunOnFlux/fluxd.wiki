@@ -9,10 +9,6 @@
 ### Full Node Wallet Downloads
 **_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.0)
 
-[comment]: <> **_Windows:_** [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe) | [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)
-
-[comment]: <> **_MacOS:_** [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac) | [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)
-
 ***
 ## Main ZelNode Setup Steps:
 1. Stand up your VPS ([guide w/ pictures for DigitalOcean Droplet Setup](https://github.com/zelcash/zelcash/wiki/Digital-Ocean-VPS-Setup-Guide) | [DigitalOcean Discount Referral Link](https://m.do.co/c/c9c22684c5db))
