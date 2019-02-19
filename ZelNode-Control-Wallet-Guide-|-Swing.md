@@ -1,5 +1,4 @@
-## BETA BETA BETA - In Progress
-## Downloads (as of 15Feb2019)
+## Downloads (as of 19Feb2019)
 
 [ZELmate Swing Wallet](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.0)
 ### Huge thanks to Valter/Cabecinha84 for all his hard work on updating the ZelCash Swing Wallet
