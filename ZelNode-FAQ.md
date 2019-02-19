@@ -19,7 +19,10 @@ ZELNODE_VIN_SPENT = Zelnode's vin (collateral transaction) is found to be spent
 ```
 
 ### "Not capable zelnode: Hot node, waiting for remote activation"
-The start zelnode command from the control wallet was not seen by the ZelNode. Start the node again via the control wallet, then run `zelcash-cli startzelnode local false` again on the ZelNode VPS/server.
+Minimum # of confirmations is not met yet. Wait for more block finds and ZelNode should go to status "Pre-enabled".
+
+### How do you unlock collateral from a ZelNode?
+Shut down the ZelNode. On the computer with your Control Wallet, go to the zelnode.conf file and delete the line for the ZelNode you want to disable.
 
 ### ZelNode private key vs. collateral address private key
 These are two completely different keys. The ZelNode priv key is generated during the install process, and is needed for the zelnode.conf file on the control wallet. Your address private key where your ZelCash is collateralized is not needed during the setup process. You should back up your private key on pen/paper and store in a very secure location. Do not enter the address private key anywhere during setup, and never give it to anyone who you do not want to have access to your funds.
