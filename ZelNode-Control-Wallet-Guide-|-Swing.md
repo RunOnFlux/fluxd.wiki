@@ -1,23 +1,12 @@
 ## BETA BETA BETA - In Progress
 ## Downloads (as of 15Feb2019)
 
-[Swing Nodes Beta](https://zelcore.io/downloads/nodes/Swing.zip) <<<---Windows Swing
+[ZELmate Swing Wallet](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.0)
 ### Huge thanks to Valter/Cabecinha84 for all his hard work on updating the ZelCash Swing Wallet
+**_Source:_**\
+https://github.com/zelcash/zelcash/
 
 ***
-
-Pre-compiled binaries\
-**_Mac:_**\
-[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac)\
-[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)\
-**_Linux:_**\
-[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd)\
-[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli)\
-**_Windows:_**\
-[daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe)\
-[CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)\
-**_Source:_**\
-https://github.com/zelcash/zelcash/tree/beta_nodes
 
 _NOTES:_
 > you just need to put the binaries inside the folder and execute ZelCashSwingWalletUI.jar
