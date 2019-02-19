@@ -7,10 +7,6 @@ https://github.com/zelcash/zelcash/
 
 ***
 
-_NOTES:_
-> you just need to put the binaries inside the folder and execute ZelCashSwingWalletUI.jar
-also, because we are on testnet, if you add, change or delete a zelnode, before you restart the wallet so that the changes take effect you will have to copy zelnode.conf file from appdata\zelcash folder to appdata\zelcash\testnet6 folder of the testnet blockchain
-
 ## Guide for using ZelCash Swing/Full Node as Control Wallet
 
 This page will provide detailed steps to standing up a ZelNode (works for BAMF, Super, or Basic).
