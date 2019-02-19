@@ -4,7 +4,7 @@
 ### It is recommended for most operators to use a VPS to run a ZelNode
 
 **Potential Issues (not an exhaustive list):**
-1. Your home network IP address will be displayed to the world. Without proper network security in place, a malicious person sniff around your IP for vulnerabilities to access your network.
+1. Your home network IP address will be displayed to the world. Without proper network security in place, a malicious person can lurk around your IP for vulnerabilities to access your network.
 2. Port forwarding: The p2p port for ZelCash will need to be open.
 3. DDOS: VPS providers typically provide mitigation tools to resist a DDOS attack, while home networks typically don't have these tools.
 4. Zelcash daemon is ran with sudo permissions, meaning the daemon has elevated access to your system. **Do not run a ZelNode on equipment that also has a funded wallet loaded.**
