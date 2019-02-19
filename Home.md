@@ -6,12 +6,12 @@
 ### Source Code:
 [Source Branch](https://github.com/zelcash/zelcash/tree/beta_nodes)
 
-### Naked Binaries Download
-**_Linux:_** [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd) | [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli)
+### Full Node Wallet Downloads
+**_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.0)
 
-**_Windows:_** [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe) | [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)
+[comment]: <> **_Windows:_** [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd.exe) | [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli.exe)
 
-**_MacOS:_** [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac) | [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)
+[comment]: <> **_MacOS:_** [daemon](https://zelcore.io/downloads/nodes/testnetv6/zelcashd-mac) | [CLI](https://zelcore.io/downloads/nodes/testnetv6/zelcash-cli-mac)
 
 ***
 ## Main ZelNode Setup Steps:
