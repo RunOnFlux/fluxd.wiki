@@ -15,7 +15,7 @@ ZELNODE_PRE_ENABLED = Zelnode has been turned on but hasn't been active enough t
 ZELNODE_ENABLED = Zelnode has been through the PRE ENABLED phase and has maintained pings with the network. 
 ZELNODE_EXPIRED = Zelnode has not pinged the network within the time frame considered to be active. 
 ZELNODE_REMOVE = Zelnode was in the EXPIRED state and after 10 minutes of being in this state. is removed from the list
-ZELNODE_VIN_SPENT = Zelnode's vin (collateral transaction) is found to be spent
+ZELNODE_MISSING = Zelnode's vin (collateral transaction) is found to be spent
 ```
 
 ### "Not capable zelnode: Hot node, waiting for remote activation"
