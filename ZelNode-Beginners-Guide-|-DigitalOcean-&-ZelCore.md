@@ -222,7 +222,16 @@
 
 ***
 
-***Step 8***
+***Step 8*** 
+* **Update VPS with the following 2 commands**
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade -y`
+
+***
+
+***Step 9***
 * **Adduser to secure your VPS, by adding a new username so you aren't running everything as root**  
 
 * **Run the command below and use a username that you want associated with this server ('whodatbamf1' is an example, you need to generate your own username)** 
@@ -233,7 +242,7 @@
 
 ***
 
-***Step 9***
+***Step 10***
 
 * **You will then need to make a new password associated with your new username.  Hit 'Enter' for the next 5 lines after your new password has been set, then 'Y' to save your information.**
 
@@ -241,34 +250,47 @@
 
 ***
 
-***Step 10***
+***Step 11***
 
 * **Grant sudo permissions for your adduser by running the command below to activate it**
 
 `usermod -aG sudo YOURUSERNAME`
 
-* **Switch to your new adduser with the following command**
-
-`su YOURUSERNAME`
-
-![Example-Bash](https://imgur.com/qYIK75u.png)
-***
-
-***Step 11***
-
-* **Paste the code below into the Putty terminal then press enter**
-
-`sudo wget https://raw.githubusercontent.com/Goose-Tech/ZelNodeInstall/master/zelnode_install.sh && sudo chmod u+x zelnode_install.sh && sudo ./zelnode_install.sh`
-***
-
-***HUGE SHOUTOUT TO GOOSE AND DK808 FOR PUTTING TOGETHER THIS INSTALL SCRIPT***
 ***
 
 ***Step 12***
 
-* **Enter your new username that we made in Step 8**
+* **Reboot server with the following command**
 
-![Example-installing](https://imgur.com/vuMGJ1s.png)
+`sudo reboot -n`
+
+* **Close Putty terminal while server reboots**
+
+***
+
+***Step 13***
+
+* **Log back into your VPS with the new username and password from Steps 9 and 10**
+
+***
+
+***Step 14***
+
+* **Paste the code below into the Putty terminal then press enter**
+
+`wget https://raw.githubusercontent.com/Goose-Tech/ZelNodeInstallv2/master/zelnodev2.sh && chmod +x zelnodev2.sh && ./zelnodev2.sh
+`
+
+***
+
+***Step 15***
+
+* **Continue to the next section while the script installs
+
+***
+
+***HUGE SHOUTOUT TO GOOSE AND DK808 FOR PUTTING TOGETHER THIS INSTALL SCRIPT***
+
 ***
 
 ## Section E : Connecting and Starting ZelNode (ZelCore and VPS)
@@ -296,27 +318,31 @@
 
 ***Step 4  (VPS)***
 
-* **Confirm IP, enter 'N' that you're not running for mainnet and enter private key from Step 15**
+* **Go back to Putty and confirm IP and enter private key from Step 3**
 
-![Example-installing](https://imgur.com/WFXTDpg.png)
+![Example-installing](https://i.imgur.com/TFMP41b.jpg.png)
 ***
 
 ***Step 5***
 
 * **Proceed to the next step while you wait for the install (this will take a few mins)**
 
+***
+
 ***Step 6***
 
 * **Go to the ZelCash block explorer** 
 
-`https://testnetnodes.zel.cash/blocks`
+`https://explorer.zel.cash/`
 
 ![Example-installing](https://imgur.com/liBNF5O.png)
 ***
 
-***Step 7***
+***Step 7 (VPS)***
 
-* **Press CTRL-C in your VPS when the blocks match explorer in Step 19**
+* **Press any key, then CTRL-C when the blocks match explorer in Step 6**
+
+![Example-installing](https://i.imgur.com/46H4YJn.jpg.png)
 
 ![Example-installing](https://imgur.com/CqD1Kqa.png)
 ***
@@ -342,7 +368,7 @@
 
 ![Example-installing](https://imgur.com/nj76J7D.png)
 
-* **You can also view your ZelNode on the block explorer `https://testnetnodes.zel.cash/zelnodes`**
+* **You can also view your ZelNode on the block explorer `https://explorer.zel.cash/zelnodes`**
 
 ![Example-installing](https://imgur.com/SkGqa6D.png)
 
