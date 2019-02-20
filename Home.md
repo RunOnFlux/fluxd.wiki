@@ -15,6 +15,9 @@
 ### [Beginners Guide!!! DigitalOcean + ZelCore](https://github.com/zelcash/zelcash/wiki/ZelNode-Beginners-Guide-%7C-DigitalOcean-&-ZelCore)
 [Advanced Guide (build from source + ZELmate (swing))](https://github.com/zelcash/zelcash/wiki/ZelNode-Advanced-Guide-%7C-Build-from-Source)
 
+### If using Beginner's guide with Install Script, use Ubuntu 18.04.5
+**Ubuntu 16.04.5 and 18.04.5 both work.**
+
 ***
 
 
