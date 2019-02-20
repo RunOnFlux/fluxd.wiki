@@ -101,7 +101,7 @@ Now its time to set up the ZELmate (Swing) full node [Control wallet here](https
 **CTRL+X**, **Y**, **Enter** to save and close zelcash.conf
 2. **Start ZelNode daemon** \
 `$ cd ~/zelcash/src/` \
-`$ sudo /.zelcashd`
+`$ sudo ./zelcashd`
 3. The daemon will launch and start benchmarking. This process takes about 5 minutes.
 4. **Get back to command prompt** \
 **CTRL + X**
