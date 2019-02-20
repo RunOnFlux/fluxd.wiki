@@ -76,7 +76,7 @@ echo "addnode=explorer.zel.zelcore.io" >> ~/.zelcash/zelcash.conf
 `$ cd ~/.zelcash/` \
 `$ wget https://zelcore.io/zelcashbootstraptxindex.zip` \
 `$ unzip zelcashbootstraptxindex.zip` \
-`$ sudo rm zelcashbootstraptxindex.zip` \
+`$ rm zelcashbootstraptxindex.zip` \
 `$ cd ~/zelcash/`
 9. **Start daemon and fully sync** \
 `$ sudo ./src/zelcashd` \
