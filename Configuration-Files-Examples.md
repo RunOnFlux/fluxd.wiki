@@ -18,8 +18,39 @@
 
 ***
 # 1. Zelcash.conf on VPS example:
-![zelcash.conf example - VPS](https://cdn.discordapp.com/attachments/406558417386471424/547863100393521154/unknown.png)
+![zelcash.conf example - VPS](https://cdn.discordapp.com/attachments/406558417386471424/547863100393521154/unknown.png) \
+**Copy/paste info**
+```
+rpcuser=username
+rpcpassword=[RANDOMPASSWORD]
+rpcallowip=127.0.0.1
+zelnode=1
+zelnodeprivkey=[YOUR ZELNODE PRIV KEY]
+listen=1
+server=1
+daemon=1
+txindex=1
+logtimestamps=1
+maxconnections=256
+externalip=[VPS IP w/o Port]
+bind=[VPS IP w/o Port]
+addnode=epxlorer.zel.cash
+addnode=explorer.zel.zelcore.io
+```
 # 2. Zelcash.conf on Control Wallet example:
-![zelcash.conf - Control wallet](https://cdn.discordapp.com/attachments/406558417386471424/547863768735154197/unknown.png)
+![zelcash.conf - Control wallet](https://cdn.discordapp.com/attachments/406558417386471424/547863768735154197/unknown.png) \
+**Copy/paste info:**
+```
+rpcuser=username
+rpcpassword=[RANDOMPASSWORD]
+rpcallowip=127.0.0.1
+server=1
+daemon=1
+txindex=1
+logtimestamps=1
+maxconnections=256
+addnode=explorer.zel.cash
+addnode=explorer.zel.zelcore.io
+```
 # 3. Zelnode.conf on Control Wallet example
 ![zelnode.conf-control wallet](https://media.discordapp.net/attachments/406558417386471424/547862674634178560/unknown.png?width=961&height=165)
