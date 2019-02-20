@@ -22,3 +22,27 @@
 2. The network upgrades will require binary updates. You will have advanced notice of these upgrades. Please keep up to date on Zel news via one of our many social media outlets (Discord #announcements, Medium, Twitter, etc.)
 3. The current benchmarking minimum requirements will likely shift (slightly) as the network is stood up and more data can be collected. Any changes will be made to keep the network fair for all node operators, and will not be used to halt the number of nodes or otherwise hamper ZelNodes that meet the specification. 
 4. Anti-cheating mechanisms will need to continually develop and be deployed to keep the network fair for those acting in good faith and maintaining the proper hardware. As new cheating methods become apparent, we will work diligently to discourage this behavior while also working on proactively stopping new forms of cheating.
+
+***
+# Requirements
+* ZelCash Collateral
+  * Basic ZelNode - 10,000 ZelCash
+  * Super ZelNode - 25,000 ZelCash
+  * BAMF ZelNode - 100,000 ZelCash
+* ZelNode Server - VPS meets the required specifications (DigitalOcean droplets used as baseline)
+  * Basic - 2vCores | 4GB RAM | 50GB SSD | 2.5TB total monthly up/down bandwidth
+  * Super - 4vCores | 8GB RAM | 150GB SSD | 4TB total monthly up/down bandwidth
+  * BAMF - 8vCores | 32GB RAM | 600GB SSD | 6TB total monthly up/down bandwidth
+* Unique, static IP address (per ZelNode)
+* PC with control wallet (does not need to be open to collect rewards)
+  * ZelCore Full Node
+  * Swing/Full Node wallet
+  * ZelCash Daemon
+* Successfully pass benchmarking
+* 97%+ uptime requirement
+
+_If you are using your own hardware, the minimum recommended system specs can be_ [found here](https://medium.com/@ZelOfficial/zelnodes-dates-specs-network-upgrade-payout-cycles-et-al-8c5b84fbbf70)
+
+_Control wallet will be the address where the collateral is stored and rewards are deposited. There is no ZelCash held on the VPS/server/ZelNode._
+
+_The VPS will run the ZelNodes daemon with a fully synced copy of the chain data_
