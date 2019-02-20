@@ -21,7 +21,7 @@
 ### ZelNodes Wiki:
 [Benchmarking Resources](https://github.com/zelcash/zelcash/wiki/Benchmarking-Reference-Guide)\
 [Selecting VPS/hardware](https://github.com/zelcash/zelcash/wiki/Selecting-VPS-providers-or-bare-metal-hardware)\
-[Setup ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-ZelCore)
+[Setup ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-ZelCore) \
 [Setup ZELmate(Swing) Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-Swing)
 
 ### Medium Article Posts:
