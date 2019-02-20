@@ -19,6 +19,8 @@
 
 
 ### ZelNodes Wiki:
+[ZelNodes FAQ](https://github.com/zelcash/zelcash/wiki/ZelNode-FAQ) \
+[Speed up syncing with bootstrap](https://github.com/zelcash/zelcash/wiki/Bootstrap-for-ZelNodes) \
 [Benchmarking Resources](https://github.com/zelcash/zelcash/wiki/Benchmarking-Reference-Guide)\
 [Selecting VPS/hardware](https://github.com/zelcash/zelcash/wiki/Selecting-VPS-providers-or-bare-metal-hardware)\
 [Setup ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-ZelCore) \
