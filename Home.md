@@ -4,19 +4,25 @@
 
 ***
 ### Source Code:
-[Source Branch](https://github.com/zelcash/zelcash/tree/beta_nodes)
+[Source Master Branch](https://github.com/zelcash/zelcash/)
 
 ### Full Node Wallet Downloads
 **_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.0) \
 **_ZelCore_** [Download](https://zelcore.io/#download)
 
 ***
+## ZelNode Setup Guides:
+[Beginners Guide!!!](https://github.com/zelcash/zelcash/wiki/ZelNode-Beginners-Guide-%7C-DigitalOcean-&-ZelCore) \
+[Advanced Guide (build from source)](https://github.com/zelcash/zelcash/wiki/ZelNode-Advanced-Guide-%7C-Build-from-Source)
+
+***
+
 
 ### ZelNodes Wiki:
-[Benchmarking Resources](https://github.com/zelcash/zelcash/wiki/Benchmarking-Synopsis-Beta)\
+[Benchmarking Resources](https://github.com/zelcash/zelcash/wiki/Benchmarking-Reference-Guide)\
 [Selecting VPS/hardware](https://github.com/zelcash/zelcash/wiki/Selecting-VPS-providers-or-bare-metal-hardware)\
-[ZelNode Setup ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-ZelCore)
-[ZelNode Setup ZELmate(Swing) Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-Swing)
+[Setup ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-ZelCore)
+[Setup ZELmate(Swing) Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-Swing)
 
 ### Medium Article Posts:
 [ZelNodes — The decentralized, scalable, high-availability computing network](https://medium.com/@ZelOfficial/zelnodes-the-decentralized-scalable-high-availability-computing-network-57c1b4245fbd)\
