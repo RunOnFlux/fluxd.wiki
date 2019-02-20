@@ -9,6 +9,7 @@
 
 ***
 ### Notes:
+**Ubuntu 16.04.5 and 18.04.5 are supported. Other Linux distributions are not currently supported. Use at your own risk.** \
 [Before Getting Started](https://github.com/zelcash/zelcash/wiki/Before-Getting-Started) <<-- Read about security implications \
 [Benchmarking Scripts used by ZelCore](https://github.com/zelcash/zelcash/wiki/Benchmarking-Synopsis-Beta) <<-- Read about how benchmarking is performed \
 [Selecting VPS/hardware](https://github.com/zelcash/zelcash/wiki/Selecting-VPS-providers-or-bare-metal-hardware) <<-- Read notes on selecting hardware for ZelNodes \
