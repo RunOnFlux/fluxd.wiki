@@ -108,7 +108,7 @@ Now its time to set up the ZELmate (Swing) full node [Control wallet here](https
 5. **Check your benchmark outputs** \
 `$ ./zelcash-cli getnodebenchmarks` \
 *Check the results against the required* [performance specifications here](https://github.com/zelcash/zelcash/wiki/Benchmarking-Synopsis-Beta#minimum-benchmarking-requirements-as-captured-from-do-droplets-at-each-spec-tier)
-6. **Go back to your Control Wallet and start the ZelNode** \
+6. **Go back to your Control Wallet and start the ZelNode** 
 * Starting the ZelNode requires at least 15 block confirmations. Allow 30+ minutes.
 * You can check the status of your ZelNode on the VPS with command `$ ./zelcash-cli getzelnodestatus` \
 ![successful activation](https://cdn.discordapp.com/attachments/406558417386471424/547638072117035010/unknown.png)
