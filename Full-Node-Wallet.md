@@ -40,7 +40,7 @@ _If you can open your full node wallet, dump the private keys to a text file and
 **Windows:** `C:\Users\YOURUSERNAME\AppData\Roaming\Zelcash\` \
 **MacOS:** `~/Library/Application Support/zelcash/` \
 **Linux:** `~/.zelcash/`
-3. **DO NOT DELETE YOUR WALLET.DAT or ZELCASH.CONF FILES**. Delete all other files and folders to clear out any possible corruption.
+3. **DO NOT DELETE ANY OF THE WALLET FILES OR ZELCASH.CONF FILES**. Delete other files and folders to clear out any possible corruption.
 4. Use the bootstrap to drastically speed up the time to sync the new chain data copy:
 * Download the bootstrap zip file (txindex is enabled for this bootstrap) [Bootstrap w/ txindex Download](https://zelcore.io/zelcashbootstraptxindex.zip)
 * Unzip the bootstrap. There will be two folders, `blocks` and `chainstate`.
