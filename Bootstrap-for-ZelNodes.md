@@ -10,6 +10,7 @@
 ## Perform these steps with the full node wallet completely shut down. Never edit any files or folders in the Zelcash data directory with the full node open.
 
 ***
+### Bootstrap Steps:
 1. Download the bootstrap zip file (txindex is enabled for this bootstrap) [Bootstrap w/ txindex Download](https://zelcore.io/zelcashbootstraptxindex.zip)
 2. Unzip the bootstrap. There will be two folders, `blocks` and `chainstate`.
 3. Navigate to your \Zelcash\ data directory
