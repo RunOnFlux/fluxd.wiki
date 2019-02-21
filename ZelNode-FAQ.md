@@ -1,11 +1,9 @@
 # Under Construction
 
-**Directory paths for control wallets on testnet:** \
-**Windows:** `C:\Users\YOURUSERNAME\AppData\Roaming\Zelcash\testnet6` \
-**MacOS:** `~/Library/Application Support/zelcash/testnet6` \
-**Linux:** `~/.zelcash/testnet6`
-
-testnet6 folder holds your testnet wallet.dat and zelnode.conf files. \Zelcash\ folder holds the zelcash.conf file.
+**Data Directory paths for Control Wallets:** \
+**Windows:** `C:\Users\YOURUSERNAME\AppData\Roaming\Zelcash\` \
+**MacOS:** `~/Library/Application Support/zelcash/` \
+**Linux:** `~/.zelcash/`
 
 ***
 
@@ -19,7 +17,7 @@ ZELNODE_MISSING = Zelnode's vin (collateral transaction) is found to be spent
 ```
 
 ### "Not capable zelnode: Hot node, waiting for remote activation"
-Minimum # of confirmations is not met yet. Wait for more block finds and ZelNode should go to status "Pre-enabled".
+Minimum # of confirmations is not met yet. Wait for more block finds, start your zelnode in your control wallet, and ZelNode should go to status "Pre-enabled".
 
 ### How do you unlock collateral from a ZelNode?
 Shut down the ZelNode. On the computer with your Control Wallet, go to the zelnode.conf file and delete the line for the ZelNode you want to disable.
@@ -28,4 +26,4 @@ Shut down the ZelNode. On the computer with your Control Wallet, go to the zelno
 These are two completely different keys. The ZelNode priv key is generated during the install process, and is needed for the zelnode.conf file on the control wallet. Your address private key where your ZelCash is collateralized is not needed during the setup process. You should back up your private key on pen/paper and store in a very secure location. Do not enter the address private key anywhere during setup, and never give it to anyone who you do not want to have access to your funds.
 
 ### ECONNREFUSED 127.0.0.1
-The daemon and CLI are having trouble communicating. Make sure you have `testnet=1` in your zelcash.conf file.
+The daemon and CLI are having trouble communicating. Make sure your zelcash.conf file is set up properly. See examples [here](https://github.com/zelcash/zelcash/wiki/Configuration-Files-Examples)
