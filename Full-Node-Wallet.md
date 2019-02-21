@@ -49,7 +49,7 @@ _If you can open your full node wallet, dump the private keys to a text file and
     * **MacOS:** `~/Library/Application Support/zelcash`
     * **Linux:** `~/.zelcash/`
 * Copy the bootstrap folders and paste into your \Zelcash\ data directory. Overwrite the current `blocks` and `chainstate` folders if necessary.
-5. Open your _zelcash.conf_ file in the directory above and edit.
+5. Open your _zelcash.conf_ file in the directory above, delete all the contents and paste in the below info.
 * Make sure you have the same parameters as below. Change the rpcpassword to any password you want without the `[ ]`'s
 ```
 rpcuser=username
