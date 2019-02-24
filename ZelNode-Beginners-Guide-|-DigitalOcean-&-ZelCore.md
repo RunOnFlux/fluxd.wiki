@@ -35,28 +35,33 @@
 
 ***
 
-***Step 2***
+***Step 2 (if necessary)***
+* **Download bootstrap file to drastically decrease sync time by clicking [here](https://github.com/zelcash/zelcash/wiki/Bootstrap-for-ZelNodes)**
+
+***
+
+***Step 3***
 * **Open your ZelCore wallet and choose 'ZelCash' (Click 'My Assets' and add 'ZelCash' if not already displayed in 'Portfolio' screen)**
 
 ![Example-OS](https://imgur.com/9WrruJR.png)
 
 ***
 
-***Step 3***
+***Step 4***
 * **'Full Node'**
 
 ![Example-OS](https://imgur.com/CXLLEth.png)
 
 ***
 
-***Step 4***
+***Step 5***
 * **'Launch Full Node'**
 
 ![Example-OS](https://imgur.com/EvEj6H2.png)
 
 ***
 
-***Step 5***
+***Step 6***
 
 * **'Launch ZelCash' when prompted** 
 
@@ -64,49 +69,49 @@
 
 ***
 
-***Step 6***
+***Step 7***
 * **Go into 'Tools' after wallet is 100% synced**
 
 ![Example-OS](https://imgur.com/uvqjVZ6.png)
 
 ***
 
-***Step 7***
+***Step 8***
 * **Open ZelNodes Management**
 
 ![Example-OS](https://imgur.com/ApVw4AU.png)
 
 ***
 
-***Step 8***
+***Step 9***
 * **Setup ZelNodes**
 
 ![Example-OS](https://imgur.com/eGZlrRC.png)
 
 ***
 
-***Step 9***
+***Step 10***
 * **'Backup all addresses' (use a text file to save info, and store in multiple secure locations)**
 
 ![Example-OS](https://imgur.com/xdQYGOP.png)
 
 ***
 
-***Step 10***
+***Step 11***
 * **Set automatic logout to 'Never'**
 
 ![Example-OS](https://imgur.com/g8niH0e.png)
 
 ***
 
-***Step 11***
+***Step 12***
 * **Continue to the next step after zelcash.conf info is generated**
 
 ![Example-OS](https://imgur.com/RTfsbRM.png)
 
 ***
 
-***Step 12***
+***Step 13***
 * **Choose which type of ZelNode you are going to set up**
 
 ![Example-OS](https://imgur.com/Q3a4MPV.png)
@@ -268,32 +273,6 @@
 
 ***
 
-***Step 13***
-
-* **Log back into your VPS with the new username and password from Steps 9 and 10**
-
-***
-
-***Step 14***
-
-* **Paste the code below into the Putty terminal then press enter**
-
-```
-sudo wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/ZelNodeInstallv2/master/zelnodev2.sh && sudo chmod u+x zelnode.sh && sudo ./zelnode.sh
-```
-
-***
-
-***Step 15***
-
-* **Continue to the next section while the script installs
-
-***
-
-***HUGE SHOUTOUT TO GOOSE AND DK808 FOR PUTTING TOGETHER THIS INSTALL SCRIPT***
-
-***
-
 ## Section E : Connecting and Starting ZelNode (ZelCore and VPS)
 
 ***Step 1 (ZelCore)*** 
@@ -317,20 +296,36 @@ sudo wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/ZelNodeInstall
 ![Example-installing](https://imgur.com/It7FQjW.png)
 ***
 
-***Step 4  (VPS)***
+***Step 4 (VPS)***
 
-* **Go back to Putty and confirm IP and enter private key from Step 3**
+* **Log back into your VPS with the new username and password from Section D: Steps 9 and 10**
+
+***
+
+***DO NOT RUN THE INSTALL SCRIPT AS ROOT, ONLY RUN IT AS THE NEW USER THAT WAS MADE IN STEP 9!!!!!!!!!!!!!!!***
+
+***
+
+***Step 5 (VPS)***
+
+* **Paste the code below into the Putty terminal then press enter**
+
+`sudo wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/ZelNodeInstallv2/master/zelnodev2.sh && sudo chmod u+x zelnode.sh && sudo ./zelnode.sh`
+
+***
+
+***HUGE SHOUTOUT TO GOOSE, SKYSLAYER AND DK808 FOR PUTTING TOGETHER THIS INSTALL SCRIPT***
+
+***
+
+***Step 6  (VPS)***
+
+* **Confirm IP and enter private key from Step 3**
 
 ![Example-installing](https://i.imgur.com/TFMP41b.jpg.png)
 ***
 
-***Step 5***
-
-* **Proceed to the next step while you wait for the install (this will take a few mins)**
-
-***
-
-***Step 6***
+***Step 7***
 
 * **Go to the ZelCash block explorer** 
 
@@ -339,7 +334,7 @@ sudo wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/ZelNodeInstall
 ![Example-installing](https://imgur.com/liBNF5O.png)
 ***
 
-***Step 7 (VPS)***
+***Step 8 (VPS)***
 
 * **Press any key, then CTRL-C when the blocks match explorer in Step 6**
 
@@ -348,7 +343,7 @@ sudo wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/ZelNodeInstall
 ![Example-installing](https://imgur.com/CqD1Kqa.png)
 ***
 
-***Step 8 (ZelCore)*** 
+***Step 9 (ZelCore)*** 
 
 * **Activate your ZelNode**
 
@@ -361,7 +356,7 @@ sudo wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/ZelNodeInstall
 ***(It will take 15 confirmations for your ZelNode to show up in 'MY ZELNODES')***
 ***
 
-***Step 9***
+***Step 10***
 
 * **Run the following command in VPS to confirm that your ZelNode is showing 'Status 4' (If VPS does not show successfully started, wait 5 minutes and run the command again. Repeat if necesary)**
 
