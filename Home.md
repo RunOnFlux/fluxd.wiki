@@ -7,7 +7,7 @@
 [Source Master Branch](https://github.com/zelcash/zelcash/)
 
 ### Full Node Wallet Downloads
-**_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.1) \
+**_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.2) \
 **_ZelCore_** [Download](https://zelcore.io/#download)
 
 ***
