@@ -8,7 +8,7 @@ A full node wallet uses a complete copy of the blockchain and a wallet file that
 Full node wallet is different than light/Portfolio wallet when you first log into ZelCore. The addresses between full node and light are not shared. You will need to Tx your collateral to your full node addresses.
 
 **Full Node requires:** 
-* Either [ZelCore](https://zelcore.io/#download) or [ZELmate/Swing](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.0) wallet
+* Either [ZelCore](https://zelcore.io/#download) or [ZELmate/Swing](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.0.2) wallet
 * A fully downloaded and synced copy of the entire ZelCash chain (done automatically by the wallet).
 * A properly configured zelcash.conf file to tell the wallet how to access the chain, p2p nodes, run the wallet and ZelNode, etc.
 
