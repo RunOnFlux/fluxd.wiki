@@ -1,5 +1,5 @@
 # IF PLANNING TO RUN ZELNODE FROM HOME/OFFICE/PERSONAL EQUIPMENT & NETWORK!!!
-## You must understand the implications of running a ZelNode on your on equipment and network. There are many possible security issues. DYOR!!!
+## You must understand the implications of running a ZelNode on your personal equipment and network. There are many possible security issues. DYOR!!!
 ### Running a ZelNode from home should only be done by those with experience/knowledge of how to set up the proper security.
 ### It is recommended for most operators to use a VPS to run a ZelNode
 
