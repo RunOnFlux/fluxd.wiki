@@ -50,4 +50,4 @@
 `git pull origin master` \
 `make -j$(nproc)`
 2. Launch the ZelCash daemon
-Start your ZelNodes via your Control Wallet
+3. Start your ZelNodes via your Control Wallet
