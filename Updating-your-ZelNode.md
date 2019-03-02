@@ -3,6 +3,8 @@
 **Release Notes:**
 * Improved ZelNodes voting system. ZelNodes are now voting for every tier and broadcasts of votes have been fixed to correctly reflect enabled ZelNodes.
 * Update ZMQ to 4.3.1
+* [Source](https://github.com/zelcash/zelcash)
+* [Apt Repo](https://github.com/zelcash/aptrepo)
 
 ### Activation is scheduled for March 6. Update your ZelNode and Control Wallet before then.
 
