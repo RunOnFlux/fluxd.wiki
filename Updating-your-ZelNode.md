@@ -11,6 +11,7 @@
 ***
 ## Control Wallet updates (Required for update):
 * If you use ZelCore, download/update to v1.4.0 "Elise" | [ZelCore Download v1.4.0](https://zelcore.io#download)
+    * Auto-update in ZelCore will require a restart of the application to apply the update.
 * If you use ZELmate, download & install v7.1.0 | [ZELmate Download v7.1.0](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.1.0)
 
 ***
