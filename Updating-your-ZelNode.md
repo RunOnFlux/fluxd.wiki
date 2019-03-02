@@ -46,8 +46,8 @@
 
 ### From source:
 1. \
-`cd zelcash/` \
-`git pull origin master` \
-`make -j$(nproc)`
+`$ cd zelcash/` \
+`$ git pull origin master` \
+`$ make -j$(nproc)`
 2. Launch the ZelCash daemon
 3. Start your ZelNodes via your Control Wallet
