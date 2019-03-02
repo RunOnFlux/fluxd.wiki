@@ -1,4 +1,4 @@
-# Update to ZelCash v3.1.0 as of 2 March 2019 - Mandatory Update
+# Update to ZelCash v3.1.0 as of 2 March 2019 - !Mandatory Update!
 
 **Release Notes:**
 * Improved ZelNodes voting system. ZelNodes are now voting for every tier and broadcasts of votes have been fixed to correctly reflect enabled ZelNodes.
@@ -7,7 +7,7 @@
 ### Activation is scheduled for March 6. Update your ZelNode and Control Wallet before then.
 
 ***
-## Control Wallet updates:
+## Control Wallet updates (Required for update):
 * If you use ZelCore, download/update to v1.4.0 "Elise" | [ZelCore Download v1.4.0](https://zelcore.io#download)
 * If you use ZELmate, download & install v7.1.0 | [ZELmate Download v7.1.0](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.1.0)
 
