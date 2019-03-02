@@ -29,18 +29,18 @@
 ### From pre-compiled binaries:
 **Use the APT repository to quickly install updated bins:** \
 1. \
-```echo 'deb https://zelcash.github.io/aptrepo/ all main' | sudo tee --append /etc/apt/sources.list.d       /zelcash.list``` \
-`gpg --keyserver keyserver.ubuntu.com --recv 4B69CA27A986265D` \
-`gpg --export 4B69CA27A986265D | sudo apt-key add -`
+`$ echo 'deb https://zelcash.github.io/aptrepo/ all main' | sudo tee --append /etc/apt/sources.list.d       /zelcash.list` \
+`$ gpg --keyserver keyserver.ubuntu.com --recv 4B69CA27A986265D` \
+`$ gpg --export 4B69CA27A986265D | sudo apt-key add -`
 2. \
-`sudo apt-get update` \
-`sudo apt-get install zelcash`
+`$ sudo apt-get update` \
+`$ sudo apt-get install zelcash`
 3. \
-`rm -f ~/zelcash/src/zelcashd` \
-`rm -f ~/zelcash/src/zelcash-cli`
+`$ rm -f ~/zelcash/src/zelcashd` \
+`$ rm -f ~/zelcash/src/zelcash-cli`
 4. \
-`cp /usr/local/bin/zelcash-cli ~/zelcash/src/` \
-`cp /usr/local/bin/zelcashd ~/zelcash/src/`
+`$ cp /usr/local/bin/zelcash-cli ~/zelcash/src/` \
+`$ cp /usr/local/bin/zelcashd ~/zelcash/src/`
 5. Launch the Zelcash daemon
 6. Start your ZelNodes via your Control Wallet
 
