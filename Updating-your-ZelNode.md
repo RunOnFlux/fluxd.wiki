@@ -30,7 +30,7 @@
 
 # If you installed your ZelNode with pre-compiled binaries or from source:
 ### From pre-compiled binaries:
-**Use the APT repository to quickly install updated bins:** \
+**Use the APT repository to quickly install updated bins:**
 1. \
 `$ echo 'deb https://zelcash.github.io/aptrepo/ all main' | sudo tee --append /etc/apt/sources.list.d/zelcash.list` \
 `$ gpg --keyserver keyserver.ubuntu.com --recv 4B69CA27A986265D` \
