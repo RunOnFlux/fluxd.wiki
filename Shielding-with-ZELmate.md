@@ -11,23 +11,18 @@ This rewards distribution method was selected as it is a completely trustless sy
 ***
 # Shield your Node rewards with ZELmate
 
-## For Windows
-
-* Open up CMD and change directory to where your zelcash-cli is located. If you don't know enter following command.
-    * `dir \zelcash-cli* /s` Give it some time as it will search your computer and will give you the path of the directory it's located.
-* Once you have the path enter \
-`cd the\path\you\just\got_from_the_last_command` \
-**Don't copy the above. Replace with your path.**
-* Open up your wallet since the daemon needs to be running in order to use CLI. While you are in your wallet, create a Sapling private address (z_address) as it will be easy on your machine when shielding. If using a sprout z_address to shield you will need at least 4gb ram to do so and could take over 30 sec for it to process compared to a few seconds and 90+% less ram usage when using a sapling z_address. Command to shield is \
-`zelcash-cli z_shieldcoinbase "*" "$ZADDR"**Replace $ZADDR` \
-with your sapling address replacing `$ZADDR`. The wildcard(*) could be left alone as it will gather all your coinbase to shield. If you only want to shield from a specific address then replace * with the t_address you want to shield coinbase from.
-* Once that transaction confirms you can leave it, or send it to a t_address using the z_sendmany command. Here is command to z_sendmany \
-`zelcash-cli z_sendmany $ZADDR "[{\"address\": \"$TADDR\", \"amount\": 5.0}]"` \
-    * Replace $ZADDR with the z_address you have shielded coinbase to and also replace $TADDR with your t_address you want to send to. Don't forget to also change 5.0 to the amount you want to send.
-
-### Linux users just add `./src/` in front of the commands above. If z_sendmany command doesn't work try it this way.
-
-e.g.:
-```
-./src/zelcash-cli z_sendmany '$Z_AADY' '[{"address": "$T_ADDY", "amount": 5.0}]'
-```
+1. Launch ZELmate and allow to fully sync.
+2. If you have not created a z-address for shielding, go to "Own Addresses" and select "New Z (Private) Sapling Address". You can name it if you wish (e.g. "shielding address").
+![new sapling addy](https://cdn.discordapp.com/attachments/406558417386471424/551825301127168001/create_z_addy_for_shielding.PNG)
+3. Go to "ZelNodes" tab and select the "Shield ZelNode(s) Reward(s)" button.
+![select shield button](https://cdn.discordapp.com/attachments/406558417386471424/551825325571440640/shield_button.PNG)
+4. Confirm that you want to shield. You can select any z-addresses available in your wallet.
+![shield OK](https://cdn.discordapp.com/attachments/406558417386471424/551825341589618689/shielding_z_addy.PNG)
+5. ZELmate will shield as much coin as it can. If there are many rewards, you might have to perform this process more than once.
+![shield success](https://cdn.discordapp.com/attachments/406558417386471424/551825328918495299/shield_success.PNG)
+6. Shielding causes a transaction to your z-address and needs to be confirmed once before you can spend the coins. \
+**Top screen shows the shielding transaction is not confirmed. Second shows it is confirmed and the coin can now be spent.**
+![not confirmed](https://cdn.discordapp.com/attachments/406558417386471424/551825336397070337/shielding_confirming.PNG)
+![confirmed](https://cdn.discordapp.com/attachments/406558417386471424/551825332471201818/shielding_confirmed.PNG)
+7. You can now send your rewards to a t-address, such as your ZelCore light wallet or other holding address you wish. Go to "Send cash", select the z-address, enter in the sending details and select "Send".
+![send to t-addy](https://cdn.discordapp.com/attachments/406558417386471424/551825320802648079/send_to_t_addy.PNG)
