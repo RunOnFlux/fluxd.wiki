@@ -5,7 +5,7 @@ For Zcash and Zcash-forked coins (like ZelCash), freshly minted (coinbase) coins
 
 This rewards distribution method was selected as it is a completely trustless system; from the moment of the block find, you as the node operator are always in control of your rewards without having to trust an intermediary. For example, there are projects that will shield your rewards for you, but first your rewards must be sent to a specific address that you do not control, the shielding is performed, and the coin is distributed back to you. This method is highly centralized and needing to trust a 3rd party goes against the ethos of the Zel Project. In the future, ZelCore will continually add features to make shielding easier for the operator.
 
-**Note:** Coinbase coins require 100 confirmations from block find to mature. The shielding process will take 2 confirms, and then you can send your rewards to an address of your choosing, which will take another 2 confirms.
+**Note:** Coinbase coins require 100 confirmations from block find to mature. The shielding process will take 1 confirm, and then you can send your rewards to an address of your choosing, which will take another 2 confirms.
 
 ***
 # Shield your Node rewards with ZELmate
@@ -17,11 +17,13 @@ This rewards distribution method was selected as it is a completely trustless sy
 ![select shield button](https://cdn.discordapp.com/attachments/406558417386471424/551825325571440640/shield_button.PNG)
 4. Confirm that you want to shield. You can select any z-addresses available in your wallet.
 ![shield OK](https://cdn.discordapp.com/attachments/406558417386471424/551825341589618689/shielding_z_addy.PNG)
-5. ZELmate will shield as much coin as it can. If there are many rewards, you might have to perform this process more than once.
+5. ZELmate will shield as much coin as it can. **If there are many rewards, you might have to perform this process more than once.**
 ![shield success](https://cdn.discordapp.com/attachments/406558417386471424/551825328918495299/shield_success.PNG)
-6. Shielding causes a transaction to your z-address and needs to be confirmed once before you can spend the coins. \
-**Top screen shows the shielding transaction is not confirmed. Second shows it is confirmed and the coin can now be spent.**
+6. Shielding causes a transaction to your z-address (costs 0.00001 Zel) and needs **1 confirmation** before you can spend the coins. \
+**Top screen shows the shielding transaction is not confirmed. Second shows it is confirmed and the coin can now be spent.** \
+_Screenshot 1:_
 ![not confirmed](https://cdn.discordapp.com/attachments/406558417386471424/551825336397070337/shielding_confirming.PNG)
+_Screenshot 2:_
 ![confirmed](https://cdn.discordapp.com/attachments/406558417386471424/551825332471201818/shielding_confirmed.PNG)
 7. You can now send your rewards to a t-address, such as your ZelCore light wallet or other holding address you wish. Go to "Send cash", select the z-address, enter in the sending details and select "Send".
 ![send to t-addy](https://cdn.discordapp.com/attachments/406558417386471424/551825320802648079/send_to_t_addy.PNG)
