@@ -11,12 +11,20 @@
 **_ZelCore_** [Download](https://zelcore.io/#download)
 
 ***
-## ZelNode Setup Guides:
+# ZelNode Setup Guides:
 ### [Beginners Guide!!! DigitalOcean + ZelCore](https://github.com/zelcash/zelcash/wiki/ZelNode-Beginners-Guide-%7C-DigitalOcean-&-ZelCore)
-[Advanced Guide (build from source + ZELmate (swing))](https://github.com/zelcash/zelcash/wiki/ZelNode-Advanced-Guide-%7C-Build-from-Source)
-
 ### If using Beginner's guide with Install Script, use Ubuntu 18.04.5
-**Ubuntu 16.04.5 and 18.04.5 both work.**
+[Advanced Guide (build from source + ZELmate (swing))](https://github.com/zelcash/zelcash/wiki/ZelNode-Advanced-Guide-%7C-Build-from-Source) \
+**Ubuntu 16.04.5 and 18.04.5 both supported.**
+
+***
+# ZelNode Update Guides:
+## Update to v3.1.0 before March 6th
+### If you used the install script:
+[ZelNode Update Guide for Install Script](https://github.com/zelcash/zelcash/wiki/Updating-your-ZelNode---Install-Script)
+
+### If you installed with pre-compiled bins or from source:
+[ZelNode Update Guide for pre-compiled/source](https://github.com/zelcash/zelcash/wiki/Updating-your-ZelNode#if-you-installed-your-zelnode-with-pre-compiled-binaries-or-from-source)
 
 ***
 
@@ -24,6 +32,8 @@
 ### ZelNodes Wiki:
 [ZelNodes FAQ](https://github.com/zelcash/zelcash/wiki/ZelNode-FAQ) \
 [Speed up syncing with bootstrap](https://github.com/zelcash/zelcash/wiki/Bootstrap-for-ZelNodes) \
+[Fix your Full Node wallet](https://github.com/zelcash/zelcash/wiki/Full-Node-Wallet) \
+[Configuration File Examples / Templates](https://github.com/zelcash/zelcash/wiki/Configuration-Files-Examples) \
 [Benchmarking Resources](https://github.com/zelcash/zelcash/wiki/Benchmarking-Reference-Guide)\
 [Selecting VPS/hardware](https://github.com/zelcash/zelcash/wiki/Selecting-VPS-providers-or-bare-metal-hardware)\
 [Setup ZelCore Control Wallet](https://github.com/zelcash/zelcash/wiki/ZelNode-Control-Wallet-Guide-%7C-ZelCore) \
