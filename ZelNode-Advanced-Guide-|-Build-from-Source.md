@@ -5,7 +5,7 @@
 ***
 ### Links:
 [Source Code Repository](https://github.com/zelcash/zelcash/) \
-[ZELmate/Swing Full Node Wallet](https://github.com/zelcash/zelcash-swing-wallet/releases)
+[ZELmate/Swing Full Node Wallet](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.1.0)
 
 ***
 ### Notes:
