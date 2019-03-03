@@ -16,7 +16,8 @@
 
 ***
 # If you used the install script:
-* Follow the README instructions at the link below to update your ZelNode/VPS to the correct version. \
+* Use the update guide with screenshots --->>> [HERE](https://github.com/zelcash/zelcash/wiki/Updating-your-ZelNode---Install-Script)
+* --OR-- Follow the README instructions at the link below to update your ZelNode/VPS to the correct version. \
 [ZelNode Update Script](https://github.com/zelcash/ZelNodeUpdate)
 * **After successfully updating your ZelNode, you will need to restart them with your updated Control Wallet (ZelCore or ZELmate)**
 ### ZelCore Control Wallet:
