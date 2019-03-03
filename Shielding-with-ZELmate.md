@@ -1,4 +1,3 @@
-### This guide was created by Community Moderator DK808. Thanks!
 We will update with photos/video soon.
 ***
 ## Shielding and why it's necessary
