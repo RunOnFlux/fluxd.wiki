@@ -48,10 +48,12 @@
 5. Launch the Zelcash daemon
 6. Start your ZelNodes via your Control Wallet
 
-### From source:
-1. \
-`$ cd zelcash/` \
-`$ git pull origin master` \
-`$ make -j$(nproc)`
+### From source (advanced users, most operators should use pre-compiled bins unless you need to build from source):
+1. Some users have had issues pulling the changes and making only the changed files. Best practice is to completely build from new source. \
+`$ rm -rf ~/zelcash` \
+`$ cd ~` \
+`$ git clone https://github.com/zelcash/zelcash.git` \
+`$ cd zelcash` \
+`$ ./zcutil/build.sh -j$(nproc)`
 2. Launch the ZelCash daemon
 3. Start your ZelNodes via your Control Wallet
