@@ -12,6 +12,7 @@
 
 ***
 # ZelNode Setup Guides:
+## Current v3.1.0 version, as of March 5 2019
 ### [Beginners Guide!!! DigitalOcean + ZelCore](https://github.com/zelcash/zelcash/wiki/ZelNode-Beginners-Guide-%7C-DigitalOcean-&-ZelCore)
 ### If using Beginner's guide with Install Script, use Ubuntu 18.04.5
 [Advanced Guide (build from source + ZELmate (swing))](https://github.com/zelcash/zelcash/wiki/ZelNode-Advanced-Guide-%7C-Build-from-Source) \
