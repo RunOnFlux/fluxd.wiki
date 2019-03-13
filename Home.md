@@ -28,6 +28,11 @@
 [ZelNode Update Guide for pre-compiled/source](https://github.com/zelcash/zelcash/wiki/Updating-your-ZelNode#if-you-installed-your-zelnode-with-pre-compiled-binaries-or-from-source)
 
 ***
+# Shielding ZelNode rewards
+### [ZelCore Guide](https://github.com/zelcash/zelcash/wiki/Shielding-with-ZelCore)
+### [ZELmate Guide](https://github.com/zelcash/zelcash/wiki/Shielding-with-ZELmate)
+
+***
 
 
 ### ZelNodes Wiki:
