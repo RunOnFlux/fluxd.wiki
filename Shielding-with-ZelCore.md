@@ -36,23 +36,41 @@ This rewards distribution method was selected as it is a completely trustless sy
 
 ***
 
+***Step 4***
+
 ***Click on 'Tools'***
 
 ![Example-OS](https://i.imgur.com/X6U0hWQ.jpg.jpg.png)
 
 ***
 
-***Step 4***
+***Step 5***
+
+***'Wallet Management'***
+
+![Example-OS](https://imgur.com/CzrzQkz.png)
+
+***
+
+***Step 6***
+
+***'Shield Coinbase'***
+
+![Example-OS](https://imgur.com/xFIyH5n.png)
+
+***
+
+***Step 7***
 
 ***Insert private address from Step 3 and click on 'Shield'***
 
 ![Example-OS](https://i.imgur.com/F1h9w7p.jpg.png)
 
-***A NEW Z ADDRESS DOESN'T HAVE TO BE MADE EACH TIME, YOU CAN USE THE SAME ADDRESS AGAIN BY CLICKING 'SEND' LIKE STEPS 6 AND 7 THAT ARE SHOWN BELOW***
+***A NEW Z ADDRESS DOESN'T HAVE TO BE MADE EACH TIME, YOU CAN USE THE SAME ADDRESS AGAIN BY CLICKING 'SEND' LIKE STEPS 9 AND 10 THAT ARE SHOWN BELOW***
 
 ***
 
-***Step 5***
+***Step 8***
 
 ***Check transaction on explorer by clicking 'Show in explorer'***
 
@@ -62,7 +80,7 @@ This rewards distribution method was selected as it is a completely trustless sy
 
 ***
 
-***Step 6***
+***Step 9***
 
 ***Click on 'Send' if you want to transfer your rewards to a transparent address (full node or light address)***
 
@@ -70,7 +88,7 @@ This rewards distribution method was selected as it is a completely trustless sy
 
 ***
 
-***Step 7***
+***Step 10***
 
 ***Select your z address in the 'From' section, and use the down arrow in the 'To' section to pick a t address***
 
@@ -87,4 +105,3 @@ This rewards distribution method was selected as it is a completely trustless sy
 ***ALWAYS BACKUP YOUR WALLET.DAT AND SAVE PRIVATE KEY WHEN GENERATING NEW ADDRESSES!!!!!!!!!!!!!!!!!***
 
 ***
-
