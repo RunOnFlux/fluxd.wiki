@@ -74,7 +74,7 @@
 * Ideally, use a flashdrive only for your crypto backups and not backing up other pieces of information.
 ### Each encryption package has different steps that you can find via Google. General steps are:
 1. Format your flashdrive to ensure it is clean.
-2. Paste your wallet and private key files to the flashdrive.
-3. Run your encryption software. Select the flashdrive as the drive to encrypt.
-4. Select a unique and strong password. This will be the key to unlocking your flashdrive.
+2. Run your encryption software. Select the flashdrive as the drive to encrypt.
+3. Select a unique and strong password. This will be the key to unlocking your flashdrive.
+4. Paste your wallet and private key files to the flashdrive.
 5. Use the backup options provided by the encryption software in case you forget your password. Store these securely.
