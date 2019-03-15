@@ -37,8 +37,8 @@
 5. **This is a plaintext file. Store it in a secure location.**
 
 ### Backup your wallet files
-**Perform these steps with the wallet closed** \
-1. Navigate to your ZelCash data directory. \
+**Perform these steps with the wallet closed** 
+1. Navigate to your ZelCash data directory. 
     * **Windows**: `C:\Users\YOURUSERNAME\AppData\Roaming\Zelcash\`
     * **MacOS**: `~/Library/Application Support/zelcash`
     * **Linux**: `~/.zelcash/`
@@ -60,8 +60,8 @@
 ![zelmate pk dump1](https://cdn.discordapp.com/attachments/406558417386471424/556151972571381760/zelmate_privkeydump1.PNG)
 2. Choose a file path and filename. Click _Save_. \
 ![zelmate pk dump 2](https://cdn.discordapp.com/attachments/406558417386471424/556151974496829469/zelmate_privkeydump2.PNG)
-3. You will receive a confirmation that your private key file was backed up to your selected directory. \
-4. **The private key file is stored in plaintext. Secure the file properly and delete from any location that is not secure, such as your everyday computer.** \
+3. You will receive a confirmation that your private key file was backed up to your selected directory.
+4. **The private key file is stored in plaintext. Secure the file properly and delete from any location that is not secure, such as your everyday computer.**
 
 ***
 # Saving Backups to Encrypted Flashdrive/storage
@@ -72,7 +72,6 @@
     * There are other suitable encryption packages
 * DYOR on which encryption package is right for your needs
 * Ideally, use a flashdrive only for your crypto backups and not backing up other pieces of information.
-\
 ### Each encryption package has different steps that you can find via Google. General steps are:
 1. Format your flashdrive to ensure it is clean.
 2. Paste your wallet and private key files to the flashdrive.
