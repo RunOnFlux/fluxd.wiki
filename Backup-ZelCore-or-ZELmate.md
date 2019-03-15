@@ -33,7 +33,7 @@
 ![zelcore wallet management](https://cdn.discordapp.com/attachments/406558417386471424/556151966472863744/zelcore_walletbackup2.PNG)
 3. Select the _Click to choose path_ button. This will open a file dialog box.
 ![zelcore export path](https://cdn.discordapp.com/attachments/406558417386471424/556151968658227211/zelcore_walletbackup3.PNG)
-4. Select the file path and file name for your private key dump. Click _Save_. 
+4. In the "Export" section, select the file path and file name for your private key dump. Click _Export_. 
 5. **This is a plaintext file. Store it in a secure location.**
 
 ### Backup your wallet files
