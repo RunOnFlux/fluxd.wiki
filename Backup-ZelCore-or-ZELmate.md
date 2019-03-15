@@ -1,13 +1,13 @@
 ### This document describes with pictures how to back up your ZelCore or ZELmate wallets
 
-* [ZelCore lite back up](https://github.com/zelcash/zelcash/wiki/_new#zelcore-portfolio-lite-wallet)
-* [ZelCore Full Node back up](https://github.com/zelcash/zelcash/wiki/_new#zelcore-full-node-wallet)
-* [ZELmate back up](https://github.com/zelcash/zelcash/wiki/_new#zelmate-swing-full-node-wallet)
-* [Encrypted Flashdrive Storage](https://github.com/zelcash/zelcash/wiki/_new#saving-backups-to-encrypted-flashdrivestorage)
+* [ZelCore lite back up](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate#zelcore-portfolio-lite-wallet)
+* [ZelCore Full Node back up](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate#zelcore-full-node-wallet)
+* [ZELmate back up](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate#zelmate-swing-full-node-wallet)
+* [Encrypted Flashdrive Storage](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate#saving-backups-to-encrypted-flashdrivestorage)
 ***
 # ZelCore Portfolio (lite) Wallet
 ## Your username + password is your backup phrase. Don't share it with anyone
-[See encrypted flashdrive section](https://github.com/zelcash/zelcash/wiki/_new#saving-backups-to-encrypted-flashdrivestorage)
+[See encrypted flashdrive section](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate#saving-backups-to-encrypted-flashdrivestorage)
 ### Secure username + password
 **Write your username and password EXACTLY as-is on pen and paper. Store in a secure location. This is your only backup option to restore ZelCore.**
 
@@ -25,7 +25,7 @@
 
 ***
 # ZelCore Full Node Wallet
-[See encrypted flashdrive section](https://github.com/zelcash/zelcash/wiki/_new#saving-backups-to-encrypted-flashdrivestorage)
+[See encrypted flashdrive section](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate#saving-backups-to-encrypted-flashdrivestorage)
 ### Backup your private keys
 1. In Full Node, select _Tools_. \
 ![zelcore tools](https://cdn.discordapp.com/attachments/406558417386471424/556151963176402944/zelcore_walletbackup1.PNG)
@@ -46,7 +46,7 @@
 ![zelcore data dir](https://cdn.discordapp.com/attachments/406558417386471424/556152478932926474/zelcore_walletbackup4.PNG)
 ***
 # ZELmate (Swing) Full Node Wallet
-[See encrypted flashdrive section](https://github.com/zelcash/zelcash/wiki/_new#saving-backups-to-encrypted-flashdrivestorage)
+[See encrypted flashdrive section](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate#saving-backups-to-encrypted-flashdrivestorage)
 ### Back up your wallet file
 1. Go to _Wallet -> Backup_. \
 ![zelmate backup1](https://cdn.discordapp.com/attachments/406558417386471424/556151976102985729/zelmate_walletbackup1.PNG)
