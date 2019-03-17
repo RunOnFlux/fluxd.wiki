@@ -10,6 +10,7 @@
 **_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.1.0) \
 **_ZelCore_** [Download](https://zelcore.io/#download)
 
+### [How to back up ZelCore (lite+full node) & ZELmate](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate)
 ***
 # ZelNode Setup Guides:
 ## Current v3.1.0 version, as of March 5 2019
