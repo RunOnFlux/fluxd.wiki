@@ -1,6 +1,6 @@
 ## Downloads (as of 02Mar2019)
 
-### [ZELmate Swing Wallet v7.1.0 Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.1.0)
+### [ZELmate Swing Wallet Download](https://github.com/zelcash/zelcash-swing-wallet/releases)
 ### Huge thanks to Valter/Cabecinha84 for all his hard work on updating the ZelCash Swing Wallet
 
 
