@@ -13,7 +13,7 @@
 ### [How to back up ZelCore (lite+full node) & ZELmate](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate)
 ***
 # ZelNode Setup Guides:
-## Current v3.1.0 version, as of March 5 2019
+## Current v3.1.1 version, as of April 19 2019
 ### [Beginners Guide!!! DigitalOcean + ZelCore](https://github.com/zelcash/zelcash/wiki/ZelNode-Beginners-Guide-%7C-DigitalOcean-&-ZelCore)
 ### If using Beginner's guide with Install Script, use Ubuntu 18.04.5
 [Advanced Guide (build from source + ZELmate (swing))](https://github.com/zelcash/zelcash/wiki/ZelNode-Advanced-Guide-%7C-Build-from-Source) \
@@ -21,7 +21,7 @@
 
 ***
 # ZelNode Update Guides:
-## Update to v3.1.0 before March 6th
+## Update to v3.1.1
 ### If you used the install script:
 [ZelNode Update Guide for Install Script](https://github.com/zelcash/zelcash/wiki/Updating-your-ZelNode---Install-Script)
 
