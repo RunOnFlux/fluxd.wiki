@@ -1,4 +1,4 @@
-# ZelCore New Users
+# ZelCore New Users - Quickstart Guide
 
 ***
 
