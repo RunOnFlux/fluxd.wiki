@@ -1,5 +1,7 @@
 # Welcome to the ZelNodes Wiki
 
+# For Deterministic ZelNode, please use [Following guide](https://github.com/dk808/deterministic-zelnode-script/wiki) 
+
 ## ZelNodes Information Index
 
 ***
