@@ -7,21 +7,21 @@
 [Source Master Branch](https://github.com/zelcash/zelcash/)
 
 ### Full Node Wallet Downloads
-**_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v7.1.0) \
+**_ZELmate (Swing)_** [Download](https://github.com/zelcash/zelcash-swing-wallet/releases/tag/v8.0.0) \
 **_ZelCore_** [Download](https://zelcore.io/#download)
 
 ### [How to back up ZelCore (lite+full node) & ZELmate](https://github.com/zelcash/zelcash/wiki/Backup-ZelCore-or-ZELmate)
 ***
 # ZelNode Setup Guides:
-## Current v3.1.1 version, as of April 19 2019
+## Current v4.0.0 version, as of March 10 2019
 ### [Beginners Guide!!! DigitalOcean + ZelCore](https://github.com/zelcash/zelcash/wiki/ZelNode-Beginners-Guide-%7C-DigitalOcean-&-ZelCore)
-### If using Beginner's guide with Install Script, use Ubuntu 18.04.5
+### If using Beginner's guide with Install Script, use Ubuntu 18.04 LTS
 [Advanced Guide (build from source + ZELmate (swing))](https://github.com/zelcash/zelcash/wiki/ZelNode-Advanced-Guide-%7C-Build-from-Source) \
-**Ubuntu 16.04.5 and 18.04.5 both supported.**
+**Officially only Ubuntu 18.04 LTS with ipv4 network is supported although other operating systems have been also tested.**
 
 ***
 # ZelNode Update Guides:
-## Update to v3.1.1
+## Update to v4.0.0
 ### If you used the install script:
 [ZelNode Update Guide for Install Script](https://github.com/zelcash/zelcash/wiki/Updating-your-ZelNode---Install-Script)
 
