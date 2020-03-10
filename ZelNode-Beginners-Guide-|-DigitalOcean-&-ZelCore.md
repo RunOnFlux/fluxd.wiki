@@ -1,4 +1,4 @@
-# Up-to-date as of 15Mar2019 | Uses 'ZelNodeInstallv3' script
+# Up-to-date as of 10Mar2020 | Uses 'ZelNodeInstallv4' script
 
 ***
 
@@ -312,11 +312,11 @@
 
 * **Paste the code below into the Putty terminal then press enter**
 
-`wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/ZelNodeInstallv3/master/zelnodev3.sh && chmod +x zelnode.sh && ./zelnode.sh`
+`wget -O zelnode.sh https://raw.githubusercontent.com/zelcash/deterministic-zelnode-script/master/install.sh && chmod +x zelnode.sh && ./zelnode.sh`
 
 ***
 
-***HUGE SHOUTOUT TO GOOSE, SKYSLAYER AND DK808 FOR PUTTING TOGETHER THIS INSTALL SCRIPT***
+***HUGE SHOUTOUT TO DK808 FOR PUTTING TOGETHER THIS INSTALL SCRIPT***
 
 ***
 
@@ -370,7 +370,7 @@
 
 ![Example-installing](https://imgur.com/SkGqa6D.png)
 
-**(It will show up as 'PRE_ENABLED' prior to 15 confirmations)**
+**(It will show up as 'STARTED' prior the ZelNode confirmation)**
 
 ***
 
