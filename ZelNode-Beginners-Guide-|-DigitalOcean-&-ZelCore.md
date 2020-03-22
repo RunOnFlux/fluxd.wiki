@@ -1,7 +1,13 @@
-# Up-to-date as of 10Mar2020 | Uses 'ZelNodeInstallv4' script
+# Up-to-date as of 22Mar2020 | [DK808's ZelNode Install Guide](https://github.com/dk808/deterministic-zelnode-script/wiki)
 
 ***
 
+***
+
+***
+
+***
+# ***THE BELOW IS DEPRICATED*** USE LINK ABOVE
 <p align="center">
   <img width="860" height="315" src="https://imgur.com/tQQkMPn.png/860/315">
 </p>
