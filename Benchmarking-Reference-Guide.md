@@ -47,20 +47,20 @@ There are a near-infinite number of possible server configurations. We are provi
 **BAMF:**
 * CPU: Intel Xeon E5-2690v1 (circa 2012+) or better
 * RAM: 32GB DDR3 or better (Xeons typically come with ECC)
-* SSD: 600GB (SATA III, 6Gb/s) or better w/ I/O speeds > 200 MB/s
+* SSD: 600GB (SATA III, 6Gb/s) or better w/ I/O speeds > 160 MB/s
 * Bandwidth: 6TB total up/down transfer w/ speeds of 100mbps+
 
 **Super:**
 * CPU: Intel i5/i7 with 4+ cores & hyperthreading (circa 2017+) or better 
 * RAM: 8GB DDR3/4 or better
-* SSD: 150GB (SATA III, 6Gb/s) or better w/ I/O speeds > 200MB/s
+* SSD: 150GB (SATA III, 6Gb/s) or better w/ I/O speeds > 160MB/s
 * Bandwidth: 4TB total up/down transfer w/ speeds of 100mbps+
 * _Possible to run in NUC-style configuration_
 
 **Basic:**
 * CPU: Intel i3 2.0GHz, Haswell Gen4 family or better
 * RAM: 4GB DDR3/4 or better
-* SSD: 50GB (SATA III, 6 Gb/s) or better w/ I/O speeds > 200MB/s
+* SSD: 50GB (SATA III, 6 Gb/s) or better w/ I/O speeds > 160MB/s
 * Bandwidth: 2.5TB total up/down transfer w/ speeds of 100mbps+
 * _Possible to run in NUC-style configuration_
 
@@ -88,7 +88,7 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 **Benchmarking performed using Ubuntu 16.04 | Sysbench v1.0.16**
 
 ## Nench
-
+-- the nench script is no longer executed since we switched to deterministic zelnodes.
 ![Nench example](https://cdn.discordapp.com/attachments/406558417386471424/539872827881422867/unknown.png)
 
 * Command: `(curl -s wget.racing/nench.sh | bash; curl -s wget.racing/nench.sh | bash) 2>&1 | tee nench.log`
@@ -99,7 +99,7 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ![Sysbench example](https://cdn.discordapp.com/attachments/406558417386471424/541503551072108545/unknown.png)
 
-* Command: `sysbench --test=cpu --threads=8 --cpu-max-prime=60000 --time=20 run` **Change --threads to 8 for BAMF, 4 for Super, 2 for Basic tiers**
+* Command: `sysbench --test=cpu --threads=1 --cpu-max-prime=60000 --time=20 run` **Change --multiply the final result with the number of vcores available on your vps/machine**
 * Check: events per second
 
 ## DD (data duplicator)
@@ -118,16 +118,16 @@ These minimum numbers are based on statistical analysis performed on roughly 12 
 > ### These specs are for Sysbench v1.0.16. Installation instructions are above.
 
 **BAMF (8vCore, 32GB RAM, 640GB SSD)**
-* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 500**
-* SSD IOPS | Nench total iops: **> 700**
-* SSD speed | dd speed (count=10k): **> 200 MB/s**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 300**
+* SSD IOPS | Nench total iops: **> 700** (no longer tested)
+* SSD speed | dd speed (count=10k): **> 160 MB/s**
 
 **Super (4vCore, 8GB RAM, 160GB SSD)**
-* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 250**
-* SSD IOPS | Nench total iops: **> 700**
-* SSD speed | dd speed (count=10k): **> 200MB/s**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 180**
+* SSD IOPS | Nench total iops: **> 700** (no longer tested)
+* SSD speed | dd speed (count=10k): **> 160MB/s**
 
-**Basic (2vCore, 4GB RAM, 80GB SSD)**
-* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 130**
-* SSD IOPS | Nench total iops: **> 700**
-* SSD speed | dd speed (count=10k): **> 200MB/s**
+**Basic (2vCore, 4GB RAM, 50GB SSD)**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 90**
+* SSD IOPS | Nench total iops: **> 700** (no longer tested)
+* SSD speed | dd speed (count=10k): **> 160MB/s**
