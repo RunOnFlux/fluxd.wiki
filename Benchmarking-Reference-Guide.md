@@ -9,7 +9,7 @@ Ubuntu 16 and 18 default to installing different versions of Sysbench. The comma
 
 ***
 
-Multiple DigitalOcean Droplets at the BAMF, Super, and Basic requirement levels were tested using two separate OSS benchmarking tools. Remember that the Zel Network is being created to provide enterprise-grade hardware to the ecosystem for future development, and the requirements reflect such.
+Multiple DigitalOcean Droplets at the Stratus, Nimbus, and Cumulus requirement levels were tested using two separate OSS benchmarking tools. Remember that the Zel Network is being created to provide enterprise-grade hardware to the ecosystem for future development, and the requirements reflect such.
 
 Tests include:
 * CPU performance via a large prime number search
@@ -31,9 +31,9 @@ Having both VPS and bare metal options provides greater decentralization of the 
 Since a VPS user typically can't specify a hardware config (CPUs can vary by luck of the draw), we have provided generic VPS hardware specs as stated below. Benchmarking is based on Droplets spec'd for each ZelNode tier. Use these numbers to check if your preferred VPS provider can meet the minimum requirements to ensure payout after network activation.
 
 **VPS hardware specs by tier**
-* **BAMF** | 8vCore | 32GB RAM | 600GB SSD | 6TB total monthly bandwidth @ 100mbps+
-* **Super** | 4vCore | 8GB RAM | 150GB SSD | 4TB total monthly bandwidth @ 100mbps+
-* **Basic** | 2vCore | 4GB RAM | 50GB SSD | 2.5TB total monthly bandwidth @ 100mbps+
+* **BAMF** | 8vCore | 32GB RAM | 600GB SSD | 6TB total monthly bandwidth @ 50mbps+
+* **Super** | 4vCore | 8GB RAM | 150GB SSD | 4TB total monthly bandwidth @ 50mbps+
+* **Basic** | 2vCore | 4GB RAM | 50GB | 2.5TB total monthly bandwidth @ 25mbps+
 
 _Drive storage specs are total space of the drive. With the OS and other small necessities being part of overhead, the true usable disk space will likely be slightly under the stated values_
 
@@ -44,24 +44,24 @@ There are a near-infinite number of possible server configurations. We are provi
 
 **Server specs by tier**
 
-**BAMF:**
+**Stratus:**
 * CPU: Intel Xeon E5-2690v1 (circa 2012+) or better
 * RAM: 32GB DDR3 or better (Xeons typically come with ECC)
 * SSD: 600GB (SATA III, 6Gb/s) or better w/ I/O speeds > 160 MB/s
-* Bandwidth: 6TB total up/down transfer w/ speeds of 100mbps+
+* Bandwidth: 6TB total up/down transfer w/ speeds of 50mbps+
 
-**Super:**
+**Nimbus:**
 * CPU: Intel i5/i7 with 4+ cores & hyperthreading (circa 2017+) or better 
 * RAM: 8GB DDR3/4 or better
 * SSD: 150GB (SATA III, 6Gb/s) or better w/ I/O speeds > 160MB/s
-* Bandwidth: 4TB total up/down transfer w/ speeds of 100mbps+
+* Bandwidth: 4TB total up/down transfer w/ speeds of 50mbps+
 * _Possible to run in NUC-style configuration_
 
-**Basic:**
-* CPU: Intel i3 2.0GHz, Haswell Gen4 family or better
+**Cumulus:**
+* CPU: Any CPU or ARM64
 * RAM: 4GB DDR3/4 or better
-* SSD: 50GB (SATA III, 6 Gb/s) or better w/ I/O speeds > 160MB/s
-* Bandwidth: 2.5TB total up/down transfer w/ speeds of 100mbps+
+* SSD: 50GB
+* Bandwidth: 2.5TB total up/down transfer w/ speeds of 25mbps+
 * _Possible to run in NUC-style configuration_
 
 ### Configurations other than stated above, or those wishing to run multiple nodes per chassis, should take care to benchmark before committing to a large capital investment. Also consider the costs of co-location, electricity, bandwidth, etc.
@@ -106,7 +106,7 @@ Built-in Linux data duplicator (dd) utility is used to test drive speed and over
 
 ![dd example](https://cdn.discordapp.com/attachments/406558417386471424/539878423879745537/unknown.png)
 
-* Command: `dd if=/dev/zero of=sb-io-test bs=1M count=10k conv=fdatasync; rm -rf sb-io-test`
+* Command: `dd if=/dev/zero of=sb-io-test bs=64k count=16k conv=fdatasync; rm -rf sb-io-test`
 * Check: Drive speed
 
 ***
@@ -117,17 +117,17 @@ These minimum numbers are based on statistical analysis performed on roughly 12 
 
 > ### These specs are for Sysbench v1.0.16. Installation instructions are above.
 
-**BAMF (8vCore, 32GB RAM, 640GB SSD)**
-* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 300**
+**Stratus (8vCore, 32GB RAM, 600GB SSD)**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 400**
 * SSD IOPS | Nench total iops: **> 700** (no longer tested)
 * SSD speed | dd speed (count=10k): **> 160 MB/s**
 
-**Super (4vCore, 8GB RAM, 160GB SSD)**
-* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 180**
+**Nimbus (4vCore, 8GB RAM, 150GB SSD)**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 200**
 * SSD IOPS | Nench total iops: **> 700** (no longer tested)
 * SSD speed | dd speed (count=10k): **> 160MB/s**
 
-**Basic (2vCore, 4GB RAM, 50GB SSD)**
-* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 90**
+**Cumulus (2vCore, 4GB RAM, 50GB)**
+* CPU | Sysbench events per second (60k max prime, 20 seconds): **> 90**(no longer tested)
 * SSD IOPS | Nench total iops: **> 700** (no longer tested)
-* SSD speed | dd speed (count=10k): **> 160MB/s**
+* SSD speed | dd speed (count=10k): **> 160MB/s** (no longer tested)
